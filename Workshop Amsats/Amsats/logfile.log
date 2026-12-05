@@ -11134,3 +11134,8 @@
 2026-11-24 13:43:45,705 - root - DEBUG - Stdout buffer ready to be read
 2026-11-24 13:43:45,807 - root - DEBUG - Stdout buffer ready to be read
 2026-11-24 13:43:45,909 - root - DEBUG - Stdout buffer ready to be read
+2026-11-24 14:02:05,722 - paramiko.transport - ERROR - Socket exception: An existing connection was forcibly closed by the remote host (10054)
+2026-11-24 14:02:05,723 - paramiko.transport - ERROR - Socket exception: An existing connection was forcibly closed by the remote host (10054)
+2026-11-24 14:02:05,724 - paramiko.transport - ERROR - Socket exception: An existing connection was forcibly closed by the remote host (10054)
+2026-11-24 14:02:05,727 - paramiko.transport - ERROR - Socket exception: An existing connection was forcibly closed by the remote host (10054)
+2026-11-24 14:02:05,735 - paramiko.transport - ERROR - Socket exception: An existing connection was forcibly closed by the remote host (10054)
