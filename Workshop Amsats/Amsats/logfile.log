@@ -11951,3 +11951,2065 @@
 2026-11-24 13:59:51,313 - paramiko.transport - DEBUG - EOF in transport thread
 2026-11-24 13:59:51,314 - root - INFO - Wrote 10 delay samples to Measurements/telem_delay_test_delay.csv
 2026-11-24 13:59:51,316 - root - INFO - delay mean 0.123 s, min 0.073 s, max 0.183 s (10 samples)
+2026-11-24 14:05:03,618 - paramiko.transport - DEBUG - starting thread (client mode): 0x99b0dd30
+2026-11-24 14:05:03,618 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_5.1.0
+2026-11-24 14:05:03,830 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-24 14:05:03,831 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-24 14:05:03,873 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-24 14:05:03,873 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-24 14:05:03,873 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-24 14:05:03,874 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - kex follows: False
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - Compression: none
+2026-11-24 14:05:03,875 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-24 14:05:03,969 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-24 14:05:03,970 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-24 14:05:03,971 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-24 14:05:03,980 - paramiko.transport - DEBUG - userauth is OK
+2026-11-24 14:05:08,736 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-24 14:05:08,738 - root - INFO - Connected to 10.199.170.48
+2026-11-24 14:05:08,740 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-24 14:05:10,216 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-24 14:05:10,216 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-24 14:05:10,271 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-24 14:05:10,271 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-24 14:05:10,281 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-24 14:05:10,281 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-24 14:05:10,359 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-24 14:05:10,359 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-24 14:05:10,367 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-24 14:05:10,367 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-24 14:05:10,376 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-24 14:05:10,376 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-24 14:05:10,432 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-24 14:05:10,432 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-24 14:05:10,437 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-24 14:05:10,437 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-24 14:05:10,448 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-24 14:05:10,449 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-24 14:05:10,502 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-24 14:05:10,502 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-24 14:05:10,512 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-24 14:05:10,512 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-24 14:05:10,521 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-24 14:05:10,522 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-24 14:05:10,574 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-24 14:05:10,574 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-24 14:05:10,583 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-24 14:05:10,583 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-24 14:05:10,595 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-24 14:05:10,595 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-24 14:05:10,649 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-24 14:05:10,649 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-24 14:05:10,654 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-24 14:05:10,654 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-24 14:05:10,720 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-24 14:05:10,720 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-24 14:05:10,792 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-24 14:05:10,792 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-24 14:05:10,808 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-24 14:05:10,808 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-24 14:05:10,817 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-24 14:05:10,817 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-24 14:05:10,869 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-24 14:05:10,869 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-24 14:05:10,895 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-24 14:05:10,896 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-24 14:05:10,931 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-24 14:05:10,932 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-24 14:05:11,048 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-24 14:05:11,048 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-24 14:05:11,055 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-24 14:05:11,055 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-24 14:05:11,065 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-24 14:05:11,065 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-24 14:05:11,171 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-24 14:05:11,171 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-24 14:05:11,177 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-24 14:05:11,178 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-24 14:05:11,200 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-24 14:05:11,200 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-24 14:05:11,264 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-24 14:05:11,265 - root - INFO - AMSAT time:    2026-11-24T14:05:10.634
+2026-11-24 14:05:11,267 - root - INFO - Computer time: 2026-11-24T14:05:10.467
+2026-11-24 14:05:11,268 - root - INFO - Clock offset (AMSAT - computer): +0.167 s +/- 0.035 s (best of 10 samples)
+2026-11-24 14:05:11,270 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-24 14:05:11,276 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-24 14:05:11,276 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-24 14:05:11,286 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-24 14:05:14,461 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-24 14:05:14,462 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-24 14:05:14,463 - root - INFO - /home/pi/CubeSatSim/telem: runs for 2.498 s on the AMSAT, 3.193 s round trip -> 0.695 s delay
+2026-11-24 14:05:14,467 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-24 14:05:22,322 - paramiko.transport - DEBUG - starting thread (client mode): 0x99b0e660
+2026-11-24 14:05:22,322 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_5.1.0
+2026-11-24 14:05:22,818 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-24 14:05:22,818 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-24 14:05:22,855 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-24 14:05:22,855 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-24 14:05:22,855 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-24 14:05:22,855 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:05:22,855 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:05:22,855 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - kex follows: False
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - Compression: none
+2026-11-24 14:05:22,856 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-24 14:05:23,019 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-24 14:05:23,019 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-24 14:05:23,020 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-24 14:05:23,029 - paramiko.transport - DEBUG - userauth is OK
+2026-11-24 14:05:27,784 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-24 14:05:27,785 - root - INFO - Connected to 10.199.170.48
+2026-11-24 14:05:27,786 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-24 14:05:29,695 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-24 14:05:29,695 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-24 14:05:29,746 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-24 14:05:29,746 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-24 14:05:29,756 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-24 14:05:29,756 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-24 14:05:29,808 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-24 14:05:29,810 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-24 14:05:29,890 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-24 14:05:29,890 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-24 14:05:29,899 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-24 14:05:29,900 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-24 14:05:30,000 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-24 14:05:30,000 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-24 14:05:30,016 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-24 14:05:30,016 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-24 14:05:30,027 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-24 14:05:30,027 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-24 14:05:30,147 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-24 14:05:30,148 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-24 14:05:30,161 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-24 14:05:30,161 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-24 14:05:30,174 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-24 14:05:30,175 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-24 14:05:30,309 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-24 14:05:30,310 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-24 14:05:30,315 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-24 14:05:30,315 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-24 14:05:30,348 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-24 14:05:30,348 - paramiko.transport - DEBUG - Ignoring message for dead channel 3
+2026-11-24 14:05:30,349 - paramiko.transport - DEBUG - Ignoring message for dead channel 3
+2026-11-24 14:05:30,349 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-24 14:05:30,470 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-24 14:05:30,471 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-24 14:05:30,476 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-24 14:05:30,476 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-24 14:05:30,531 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-24 14:05:30,532 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-24 14:05:30,581 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-24 14:05:30,582 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-24 14:05:30,590 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-24 14:05:30,591 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-24 14:05:30,602 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-24 14:05:30,603 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-24 14:05:30,692 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-24 14:05:30,693 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-24 14:05:30,700 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-24 14:05:30,700 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-24 14:05:30,716 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-24 14:05:30,717 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-24 14:05:30,771 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-24 14:05:30,773 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-24 14:05:30,831 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-24 14:05:30,832 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-24 14:05:30,846 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-24 14:05:30,846 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-24 14:05:30,901 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-24 14:05:30,902 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-24 14:05:30,908 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-24 14:05:30,909 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-24 14:05:30,922 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-24 14:05:30,923 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-24 14:05:30,981 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-24 14:05:30,982 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-24 14:05:30,993 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-24 14:05:30,994 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-24 14:05:31,006 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-24 14:05:31,007 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-24 14:05:31,067 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-24 14:05:31,068 - paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+2026-11-24 14:05:31,073 - paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+2026-11-24 14:05:31,074 - paramiko.transport - DEBUG - Secsh channel 11 opened.
+2026-11-24 14:05:31,086 - paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+2026-11-24 14:05:31,087 - paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+2026-11-24 14:05:31,157 - paramiko.transport - DEBUG - [chan 11] EOF received (11)
+2026-11-24 14:05:31,159 - paramiko.transport - DEBUG - [chan 12] Max packet in: 32768 bytes
+2026-11-24 14:05:31,172 - paramiko.transport - DEBUG - [chan 12] Max packet out: 32768 bytes
+2026-11-24 14:05:31,172 - paramiko.transport - DEBUG - Secsh channel 12 opened.
+2026-11-24 14:05:31,182 - paramiko.transport - DEBUG - [chan 12] Sesch channel 12 request ok
+2026-11-24 14:05:31,182 - paramiko.transport - DEBUG - [chan 12] EOF sent (12)
+2026-11-24 14:05:31,246 - paramiko.transport - DEBUG - [chan 12] EOF received (12)
+2026-11-24 14:05:31,247 - paramiko.transport - DEBUG - [chan 13] Max packet in: 32768 bytes
+2026-11-24 14:05:31,265 - paramiko.transport - DEBUG - [chan 13] Max packet out: 32768 bytes
+2026-11-24 14:05:31,265 - paramiko.transport - DEBUG - Secsh channel 13 opened.
+2026-11-24 14:05:31,278 - paramiko.transport - DEBUG - [chan 13] Sesch channel 13 request ok
+2026-11-24 14:05:31,278 - paramiko.transport - DEBUG - [chan 13] EOF sent (13)
+2026-11-24 14:05:31,356 - paramiko.transport - DEBUG - [chan 13] EOF received (13)
+2026-11-24 14:05:31,356 - paramiko.transport - DEBUG - [chan 14] Max packet in: 32768 bytes
+2026-11-24 14:05:31,362 - paramiko.transport - DEBUG - [chan 14] Max packet out: 32768 bytes
+2026-11-24 14:05:31,363 - paramiko.transport - DEBUG - Secsh channel 14 opened.
+2026-11-24 14:05:31,423 - paramiko.transport - DEBUG - [chan 14] Sesch channel 14 request ok
+2026-11-24 14:05:31,424 - paramiko.transport - DEBUG - [chan 14] EOF sent (14)
+2026-11-24 14:05:31,481 - paramiko.transport - DEBUG - [chan 14] EOF received (14)
+2026-11-24 14:05:31,482 - paramiko.transport - DEBUG - [chan 15] Max packet in: 32768 bytes
+2026-11-24 14:05:31,487 - paramiko.transport - DEBUG - [chan 15] Max packet out: 32768 bytes
+2026-11-24 14:05:31,487 - paramiko.transport - DEBUG - Secsh channel 15 opened.
+2026-11-24 14:05:31,507 - paramiko.transport - DEBUG - [chan 15] Sesch channel 15 request ok
+2026-11-24 14:05:31,507 - paramiko.transport - DEBUG - [chan 15] EOF sent (15)
+2026-11-24 14:05:31,568 - paramiko.transport - DEBUG - [chan 15] EOF received (15)
+2026-11-24 14:05:31,568 - paramiko.transport - DEBUG - [chan 16] Max packet in: 32768 bytes
+2026-11-24 14:05:31,576 - paramiko.transport - DEBUG - [chan 16] Max packet out: 32768 bytes
+2026-11-24 14:05:31,576 - paramiko.transport - DEBUG - Secsh channel 16 opened.
+2026-11-24 14:05:31,634 - paramiko.transport - DEBUG - [chan 16] Sesch channel 16 request ok
+2026-11-24 14:05:31,635 - paramiko.transport - DEBUG - [chan 16] EOF sent (16)
+2026-11-24 14:05:31,686 - paramiko.transport - DEBUG - [chan 16] EOF received (16)
+2026-11-24 14:05:31,687 - paramiko.transport - DEBUG - [chan 17] Max packet in: 32768 bytes
+2026-11-24 14:05:31,695 - paramiko.transport - DEBUG - [chan 17] Max packet out: 32768 bytes
+2026-11-24 14:05:31,695 - paramiko.transport - DEBUG - Secsh channel 17 opened.
+2026-11-24 14:05:31,708 - paramiko.transport - DEBUG - [chan 17] Sesch channel 17 request ok
+2026-11-24 14:05:31,708 - paramiko.transport - DEBUG - [chan 17] EOF sent (17)
+2026-11-24 14:05:31,764 - paramiko.transport - DEBUG - [chan 17] EOF received (17)
+2026-11-24 14:05:31,764 - paramiko.transport - DEBUG - [chan 18] Max packet in: 32768 bytes
+2026-11-24 14:05:31,772 - paramiko.transport - DEBUG - [chan 18] Max packet out: 32768 bytes
+2026-11-24 14:05:31,772 - paramiko.transport - DEBUG - Secsh channel 18 opened.
+2026-11-24 14:05:31,833 - paramiko.transport - DEBUG - [chan 18] Sesch channel 18 request ok
+2026-11-24 14:05:31,833 - paramiko.transport - DEBUG - [chan 18] EOF sent (18)
+2026-11-24 14:05:31,890 - paramiko.transport - DEBUG - [chan 18] EOF received (18)
+2026-11-24 14:05:31,891 - paramiko.transport - DEBUG - [chan 19] Max packet in: 32768 bytes
+2026-11-24 14:05:31,928 - paramiko.transport - DEBUG - [chan 19] Max packet out: 32768 bytes
+2026-11-24 14:05:31,929 - paramiko.transport - DEBUG - Secsh channel 19 opened.
+2026-11-24 14:05:31,950 - paramiko.transport - DEBUG - [chan 19] Sesch channel 19 request ok
+2026-11-24 14:05:31,950 - paramiko.transport - DEBUG - [chan 19] EOF sent (19)
+2026-11-24 14:05:32,000 - paramiko.transport - DEBUG - [chan 19] EOF received (19)
+2026-11-24 14:05:32,001 - paramiko.transport - DEBUG - [chan 20] Max packet in: 32768 bytes
+2026-11-24 14:05:32,009 - paramiko.transport - DEBUG - [chan 20] Max packet out: 32768 bytes
+2026-11-24 14:05:32,010 - paramiko.transport - DEBUG - Secsh channel 20 opened.
+2026-11-24 14:05:32,025 - paramiko.transport - DEBUG - [chan 20] Sesch channel 20 request ok
+2026-11-24 14:05:32,026 - paramiko.transport - DEBUG - [chan 20] EOF sent (20)
+2026-11-24 14:05:32,079 - paramiko.transport - DEBUG - [chan 20] EOF received (20)
+2026-11-24 14:05:32,080 - paramiko.transport - DEBUG - [chan 21] Max packet in: 32768 bytes
+2026-11-24 14:05:32,086 - paramiko.transport - DEBUG - [chan 21] Max packet out: 32768 bytes
+2026-11-24 14:05:32,087 - paramiko.transport - DEBUG - Secsh channel 21 opened.
+2026-11-24 14:05:32,146 - paramiko.transport - DEBUG - [chan 21] Sesch channel 21 request ok
+2026-11-24 14:05:32,147 - paramiko.transport - DEBUG - [chan 21] EOF sent (21)
+2026-11-24 14:05:32,201 - paramiko.transport - DEBUG - [chan 21] EOF received (21)
+2026-11-24 14:05:32,203 - paramiko.transport - DEBUG - [chan 22] Max packet in: 32768 bytes
+2026-11-24 14:05:32,211 - paramiko.transport - DEBUG - [chan 22] Max packet out: 32768 bytes
+2026-11-24 14:05:32,212 - paramiko.transport - DEBUG - Secsh channel 22 opened.
+2026-11-24 14:05:32,222 - paramiko.transport - DEBUG - [chan 22] Sesch channel 22 request ok
+2026-11-24 14:05:32,223 - paramiko.transport - DEBUG - [chan 22] EOF sent (22)
+2026-11-24 14:05:32,283 - paramiko.transport - DEBUG - [chan 22] EOF received (22)
+2026-11-24 14:05:32,283 - paramiko.transport - DEBUG - [chan 23] Max packet in: 32768 bytes
+2026-11-24 14:05:32,296 - paramiko.transport - DEBUG - [chan 23] Max packet out: 32768 bytes
+2026-11-24 14:05:32,296 - paramiko.transport - DEBUG - Secsh channel 23 opened.
+2026-11-24 14:05:32,367 - paramiko.transport - DEBUG - [chan 23] Sesch channel 23 request ok
+2026-11-24 14:05:32,368 - paramiko.transport - DEBUG - [chan 23] EOF sent (23)
+2026-11-24 14:05:32,743 - paramiko.transport - DEBUG - [chan 23] EOF received (23)
+2026-11-24 14:05:32,744 - paramiko.transport - DEBUG - [chan 24] Max packet in: 32768 bytes
+2026-11-24 14:05:32,753 - paramiko.transport - DEBUG - [chan 24] Max packet out: 32768 bytes
+2026-11-24 14:05:32,754 - paramiko.transport - DEBUG - Secsh channel 24 opened.
+2026-11-24 14:05:32,765 - paramiko.transport - DEBUG - [chan 24] Sesch channel 24 request ok
+2026-11-24 14:05:32,765 - paramiko.transport - DEBUG - [chan 24] EOF sent (24)
+2026-11-24 14:05:32,810 - paramiko.transport - DEBUG - [chan 24] EOF received (24)
+2026-11-24 14:05:32,811 - paramiko.transport - DEBUG - [chan 25] Max packet in: 32768 bytes
+2026-11-24 14:05:32,816 - paramiko.transport - DEBUG - [chan 25] Max packet out: 32768 bytes
+2026-11-24 14:05:32,816 - paramiko.transport - DEBUG - Secsh channel 25 opened.
+2026-11-24 14:05:32,871 - paramiko.transport - DEBUG - [chan 25] Sesch channel 25 request ok
+2026-11-24 14:05:32,871 - paramiko.transport - DEBUG - [chan 25] EOF sent (25)
+2026-11-24 14:05:32,923 - paramiko.transport - DEBUG - [chan 25] EOF received (25)
+2026-11-24 14:05:32,923 - paramiko.transport - DEBUG - [chan 26] Max packet in: 32768 bytes
+2026-11-24 14:05:32,929 - paramiko.transport - DEBUG - [chan 26] Max packet out: 32768 bytes
+2026-11-24 14:05:32,930 - paramiko.transport - DEBUG - Secsh channel 26 opened.
+2026-11-24 14:05:32,947 - paramiko.transport - DEBUG - [chan 26] Sesch channel 26 request ok
+2026-11-24 14:05:32,947 - paramiko.transport - DEBUG - [chan 26] EOF sent (26)
+2026-11-24 14:05:32,997 - paramiko.transport - DEBUG - [chan 26] EOF received (26)
+2026-11-24 14:05:32,998 - paramiko.transport - DEBUG - [chan 27] Max packet in: 32768 bytes
+2026-11-24 14:05:33,004 - paramiko.transport - DEBUG - [chan 27] Max packet out: 32768 bytes
+2026-11-24 14:05:33,004 - paramiko.transport - DEBUG - Secsh channel 27 opened.
+2026-11-24 14:05:33,063 - paramiko.transport - DEBUG - [chan 27] Sesch channel 27 request ok
+2026-11-24 14:05:33,064 - paramiko.transport - DEBUG - [chan 27] EOF sent (27)
+2026-11-24 14:05:33,165 - paramiko.transport - DEBUG - [chan 27] EOF received (27)
+2026-11-24 14:05:33,165 - paramiko.transport - DEBUG - [chan 28] Max packet in: 32768 bytes
+2026-11-24 14:05:33,171 - paramiko.transport - DEBUG - [chan 28] Max packet out: 32768 bytes
+2026-11-24 14:05:33,172 - paramiko.transport - DEBUG - Secsh channel 28 opened.
+2026-11-24 14:05:33,186 - paramiko.transport - DEBUG - [chan 28] Sesch channel 28 request ok
+2026-11-24 14:05:33,186 - paramiko.transport - DEBUG - [chan 28] EOF sent (28)
+2026-11-24 14:05:33,335 - paramiko.transport - DEBUG - [chan 28] EOF received (28)
+2026-11-24 14:05:33,336 - paramiko.transport - DEBUG - [chan 29] Max packet in: 32768 bytes
+2026-11-24 14:05:33,341 - paramiko.transport - DEBUG - [chan 29] Max packet out: 32768 bytes
+2026-11-24 14:05:33,342 - paramiko.transport - DEBUG - Secsh channel 29 opened.
+2026-11-24 14:05:33,356 - paramiko.transport - DEBUG - [chan 29] Sesch channel 29 request ok
+2026-11-24 14:05:33,356 - paramiko.transport - DEBUG - [chan 29] EOF sent (29)
+2026-11-24 14:05:33,397 - paramiko.transport - DEBUG - Ignoring message for dead channel 28
+2026-11-24 14:05:33,397 - paramiko.transport - DEBUG - Ignoring message for dead channel 28
+2026-11-24 14:05:33,542 - paramiko.transport - DEBUG - [chan 29] EOF received (29)
+2026-11-24 14:05:33,542 - root - INFO - AMSAT time:    2026-11-24T14:05:32.946
+2026-11-24 14:05:33,544 - root - INFO - Computer time: 2026-11-24T14:05:32.777
+2026-11-24 14:05:33,545 - root - INFO - Clock offset (AMSAT - computer): +0.168 s +/- 0.033 s (best of 30 samples)
+2026-11-24 14:05:33,546 - paramiko.transport - DEBUG - [chan 30] Max packet in: 32768 bytes
+2026-11-24 14:05:33,589 - paramiko.transport - DEBUG - [chan 30] Max packet out: 32768 bytes
+2026-11-24 14:05:33,589 - paramiko.transport - DEBUG - Secsh channel 30 opened.
+2026-11-24 14:05:33,599 - paramiko.transport - DEBUG - [chan 30] Sesch channel 30 request ok
+2026-11-24 14:05:36,137 - paramiko.transport - DEBUG - [chan 30] EOF received (30)
+2026-11-24 14:05:36,138 - paramiko.transport - DEBUG - [chan 30] EOF sent (30)
+2026-11-24 14:05:36,139 - root - INFO - /home/pi/CubeSatSim/telem: runs for 2.245 s on the AMSAT, 2.593 s round trip -> 0.348 s delay
+2026-11-24 14:05:36,144 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-24 14:06:32,302 - paramiko.transport - DEBUG - starting thread (client mode): 0x99b0e900
+2026-11-24 14:06:32,303 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_5.1.0
+2026-11-24 14:06:32,515 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-24 14:06:32,516 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:06:32,538 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - kex follows: False
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - Compression: none
+2026-11-24 14:06:32,539 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-24 14:06:32,632 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-24 14:06:32,632 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-24 14:06:32,633 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-24 14:06:32,640 - paramiko.transport - DEBUG - userauth is OK
+2026-11-24 14:06:37,420 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-24 14:06:37,424 - root - INFO - Connected to 10.199.170.48
+2026-11-24 14:06:37,427 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-24 14:06:39,395 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-24 14:06:39,395 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-24 14:06:39,446 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-24 14:06:39,446 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-24 14:06:39,458 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-24 14:06:39,458 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-24 14:06:39,510 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-24 14:06:39,511 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-24 14:06:39,569 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-24 14:06:39,569 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-24 14:06:39,581 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-24 14:06:39,581 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-24 14:06:39,680 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-24 14:06:39,680 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-24 14:06:39,687 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-24 14:06:39,688 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-24 14:06:39,709 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-24 14:06:39,710 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-24 14:06:39,804 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-24 14:06:39,805 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-24 14:06:39,815 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-24 14:06:39,816 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-24 14:06:39,826 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-24 14:06:39,827 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-24 14:06:39,924 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-24 14:06:39,925 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-24 14:06:39,934 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-24 14:06:39,934 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-24 14:06:39,945 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-24 14:06:39,946 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-24 14:06:39,996 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-24 14:06:39,996 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-24 14:06:40,002 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-24 14:06:40,003 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-24 14:06:40,062 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-24 14:06:40,063 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-24 14:06:40,113 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-24 14:06:40,113 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-24 14:06:40,119 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-24 14:06:40,120 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-24 14:06:40,182 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-24 14:06:40,183 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-24 14:06:40,244 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-24 14:06:40,244 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-24 14:06:40,251 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-24 14:06:40,251 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-24 14:06:40,264 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-24 14:06:40,264 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-24 14:06:40,314 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-24 14:06:40,315 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-24 14:06:40,384 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-24 14:06:40,385 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-24 14:06:40,395 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-24 14:06:40,396 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-24 14:06:40,491 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-24 14:06:40,492 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-24 14:06:40,501 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-24 14:06:40,502 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-24 14:06:40,546 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-24 14:06:40,546 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-24 14:06:40,572 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-24 14:06:40,572 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-24 14:06:40,618 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-24 14:06:40,618 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-24 14:06:40,682 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-24 14:06:40,682 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-24 14:06:40,744 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-24 14:06:40,745 - paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+2026-11-24 14:06:40,755 - paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+2026-11-24 14:06:40,756 - paramiko.transport - DEBUG - Secsh channel 11 opened.
+2026-11-24 14:06:40,769 - paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+2026-11-24 14:06:40,770 - paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+2026-11-24 14:06:40,828 - paramiko.transport - DEBUG - [chan 11] EOF received (11)
+2026-11-24 14:06:40,829 - paramiko.transport - DEBUG - [chan 12] Max packet in: 32768 bytes
+2026-11-24 14:06:40,835 - paramiko.transport - DEBUG - [chan 12] Max packet out: 32768 bytes
+2026-11-24 14:06:40,835 - paramiko.transport - DEBUG - Secsh channel 12 opened.
+2026-11-24 14:06:40,847 - paramiko.transport - DEBUG - [chan 12] Sesch channel 12 request ok
+2026-11-24 14:06:40,847 - paramiko.transport - DEBUG - [chan 12] EOF sent (12)
+2026-11-24 14:06:40,929 - paramiko.transport - DEBUG - [chan 12] EOF received (12)
+2026-11-24 14:06:40,931 - paramiko.transport - DEBUG - [chan 13] Max packet in: 32768 bytes
+2026-11-24 14:06:40,943 - paramiko.transport - DEBUG - [chan 13] Max packet out: 32768 bytes
+2026-11-24 14:06:40,944 - paramiko.transport - DEBUG - Secsh channel 13 opened.
+2026-11-24 14:06:40,954 - paramiko.transport - DEBUG - [chan 13] Sesch channel 13 request ok
+2026-11-24 14:06:40,955 - paramiko.transport - DEBUG - [chan 13] EOF sent (13)
+2026-11-24 14:06:41,059 - paramiko.transport - DEBUG - [chan 13] EOF received (13)
+2026-11-24 14:06:41,060 - paramiko.transport - DEBUG - [chan 14] Max packet in: 32768 bytes
+2026-11-24 14:06:41,066 - paramiko.transport - DEBUG - [chan 14] Max packet out: 32768 bytes
+2026-11-24 14:06:41,066 - paramiko.transport - DEBUG - Secsh channel 14 opened.
+2026-11-24 14:06:41,077 - paramiko.transport - DEBUG - [chan 14] Sesch channel 14 request ok
+2026-11-24 14:06:41,077 - paramiko.transport - DEBUG - [chan 14] EOF sent (14)
+2026-11-24 14:06:41,166 - paramiko.transport - DEBUG - [chan 14] EOF received (14)
+2026-11-24 14:06:41,166 - paramiko.transport - DEBUG - [chan 15] Max packet in: 32768 bytes
+2026-11-24 14:06:41,171 - paramiko.transport - DEBUG - [chan 15] Max packet out: 32768 bytes
+2026-11-24 14:06:41,171 - paramiko.transport - DEBUG - Secsh channel 15 opened.
+2026-11-24 14:06:41,181 - paramiko.transport - DEBUG - [chan 15] Sesch channel 15 request ok
+2026-11-24 14:06:41,182 - paramiko.transport - DEBUG - [chan 15] EOF sent (15)
+2026-11-24 14:06:41,234 - paramiko.transport - DEBUG - [chan 15] EOF received (15)
+2026-11-24 14:06:41,235 - paramiko.transport - DEBUG - [chan 16] Max packet in: 32768 bytes
+2026-11-24 14:06:41,244 - paramiko.transport - DEBUG - [chan 16] Max packet out: 32768 bytes
+2026-11-24 14:06:41,244 - paramiko.transport - DEBUG - Secsh channel 16 opened.
+2026-11-24 14:06:41,254 - paramiko.transport - DEBUG - [chan 16] Sesch channel 16 request ok
+2026-11-24 14:06:41,254 - paramiko.transport - DEBUG - [chan 16] EOF sent (16)
+2026-11-24 14:06:41,310 - paramiko.transport - DEBUG - [chan 16] EOF received (16)
+2026-11-24 14:06:41,311 - paramiko.transport - DEBUG - [chan 17] Max packet in: 32768 bytes
+2026-11-24 14:06:41,371 - paramiko.transport - DEBUG - [chan 17] Max packet out: 32768 bytes
+2026-11-24 14:06:41,371 - paramiko.transport - DEBUG - Secsh channel 17 opened.
+2026-11-24 14:06:41,381 - paramiko.transport - DEBUG - [chan 17] Sesch channel 17 request ok
+2026-11-24 14:06:41,381 - paramiko.transport - DEBUG - [chan 17] EOF sent (17)
+2026-11-24 14:06:41,443 - paramiko.transport - DEBUG - [chan 17] EOF received (17)
+2026-11-24 14:06:41,443 - paramiko.transport - DEBUG - [chan 18] Max packet in: 32768 bytes
+2026-11-24 14:06:41,458 - paramiko.transport - DEBUG - [chan 18] Max packet out: 32768 bytes
+2026-11-24 14:06:41,459 - paramiko.transport - DEBUG - Secsh channel 18 opened.
+2026-11-24 14:06:41,471 - paramiko.transport - DEBUG - [chan 18] Sesch channel 18 request ok
+2026-11-24 14:06:41,471 - paramiko.transport - DEBUG - [chan 18] EOF sent (18)
+2026-11-24 14:06:41,577 - paramiko.transport - DEBUG - [chan 18] EOF received (18)
+2026-11-24 14:06:41,578 - paramiko.transport - DEBUG - [chan 19] Max packet in: 32768 bytes
+2026-11-24 14:06:41,587 - paramiko.transport - DEBUG - [chan 19] Max packet out: 32768 bytes
+2026-11-24 14:06:41,587 - paramiko.transport - DEBUG - Secsh channel 19 opened.
+2026-11-24 14:06:41,597 - paramiko.transport - DEBUG - [chan 19] Sesch channel 19 request ok
+2026-11-24 14:06:41,597 - paramiko.transport - DEBUG - [chan 19] EOF sent (19)
+2026-11-24 14:06:41,702 - paramiko.transport - DEBUG - [chan 19] EOF received (19)
+2026-11-24 14:06:41,703 - paramiko.transport - DEBUG - [chan 20] Max packet in: 32768 bytes
+2026-11-24 14:06:41,713 - paramiko.transport - DEBUG - [chan 20] Max packet out: 32768 bytes
+2026-11-24 14:06:41,713 - paramiko.transport - DEBUG - Secsh channel 20 opened.
+2026-11-24 14:06:41,723 - paramiko.transport - DEBUG - [chan 20] Sesch channel 20 request ok
+2026-11-24 14:06:41,723 - paramiko.transport - DEBUG - [chan 20] EOF sent (20)
+2026-11-24 14:06:41,844 - paramiko.transport - DEBUG - [chan 20] EOF received (20)
+2026-11-24 14:06:41,844 - paramiko.transport - DEBUG - [chan 21] Max packet in: 32768 bytes
+2026-11-24 14:06:41,864 - paramiko.transport - DEBUG - [chan 21] Max packet out: 32768 bytes
+2026-11-24 14:06:41,864 - paramiko.transport - DEBUG - Secsh channel 21 opened.
+2026-11-24 14:06:41,873 - paramiko.transport - DEBUG - [chan 21] Sesch channel 21 request ok
+2026-11-24 14:06:41,873 - paramiko.transport - DEBUG - [chan 21] EOF sent (21)
+2026-11-24 14:06:42,006 - paramiko.transport - DEBUG - [chan 21] EOF received (21)
+2026-11-24 14:06:42,006 - paramiko.transport - DEBUG - [chan 22] Max packet in: 32768 bytes
+2026-11-24 14:06:42,016 - paramiko.transport - DEBUG - [chan 22] Max packet out: 32768 bytes
+2026-11-24 14:06:42,016 - paramiko.transport - DEBUG - Secsh channel 22 opened.
+2026-11-24 14:06:42,030 - paramiko.transport - DEBUG - [chan 22] Sesch channel 22 request ok
+2026-11-24 14:06:42,030 - paramiko.transport - DEBUG - [chan 22] EOF sent (22)
+2026-11-24 14:06:42,140 - paramiko.transport - DEBUG - [chan 22] EOF received (22)
+2026-11-24 14:06:42,140 - paramiko.transport - DEBUG - [chan 23] Max packet in: 32768 bytes
+2026-11-24 14:06:42,147 - paramiko.transport - DEBUG - [chan 23] Max packet out: 32768 bytes
+2026-11-24 14:06:42,147 - paramiko.transport - DEBUG - Secsh channel 23 opened.
+2026-11-24 14:06:42,159 - paramiko.transport - DEBUG - [chan 23] Sesch channel 23 request ok
+2026-11-24 14:06:42,159 - paramiko.transport - DEBUG - [chan 23] EOF sent (23)
+2026-11-24 14:06:42,242 - paramiko.transport - DEBUG - [chan 23] EOF received (23)
+2026-11-24 14:06:42,243 - paramiko.transport - DEBUG - [chan 24] Max packet in: 32768 bytes
+2026-11-24 14:06:42,252 - paramiko.transport - DEBUG - [chan 24] Max packet out: 32768 bytes
+2026-11-24 14:06:42,252 - paramiko.transport - DEBUG - Secsh channel 24 opened.
+2026-11-24 14:06:42,263 - paramiko.transport - DEBUG - [chan 24] Sesch channel 24 request ok
+2026-11-24 14:06:42,263 - paramiko.transport - DEBUG - [chan 24] EOF sent (24)
+2026-11-24 14:06:42,318 - paramiko.transport - DEBUG - [chan 24] EOF received (24)
+2026-11-24 14:06:42,319 - paramiko.transport - DEBUG - [chan 25] Max packet in: 32768 bytes
+2026-11-24 14:06:42,336 - paramiko.transport - DEBUG - [chan 25] Max packet out: 32768 bytes
+2026-11-24 14:06:42,336 - paramiko.transport - DEBUG - Secsh channel 25 opened.
+2026-11-24 14:06:42,346 - paramiko.transport - DEBUG - [chan 25] Sesch channel 25 request ok
+2026-11-24 14:06:42,346 - paramiko.transport - DEBUG - [chan 25] EOF sent (25)
+2026-11-24 14:06:42,397 - paramiko.transport - DEBUG - [chan 25] EOF received (25)
+2026-11-24 14:06:42,398 - paramiko.transport - DEBUG - [chan 26] Max packet in: 32768 bytes
+2026-11-24 14:06:42,459 - paramiko.transport - DEBUG - [chan 26] Max packet out: 32768 bytes
+2026-11-24 14:06:42,460 - paramiko.transport - DEBUG - Secsh channel 26 opened.
+2026-11-24 14:06:42,470 - paramiko.transport - DEBUG - [chan 26] Sesch channel 26 request ok
+2026-11-24 14:06:42,470 - paramiko.transport - DEBUG - [chan 26] EOF sent (26)
+2026-11-24 14:06:42,530 - paramiko.transport - DEBUG - [chan 26] EOF received (26)
+2026-11-24 14:06:42,531 - paramiko.transport - DEBUG - [chan 27] Max packet in: 32768 bytes
+2026-11-24 14:06:42,538 - paramiko.transport - DEBUG - [chan 27] Max packet out: 32768 bytes
+2026-11-24 14:06:42,538 - paramiko.transport - DEBUG - Secsh channel 27 opened.
+2026-11-24 14:06:42,550 - paramiko.transport - DEBUG - [chan 27] Sesch channel 27 request ok
+2026-11-24 14:06:42,550 - paramiko.transport - DEBUG - [chan 27] EOF sent (27)
+2026-11-24 14:06:42,610 - paramiko.transport - DEBUG - [chan 27] EOF received (27)
+2026-11-24 14:06:42,611 - paramiko.transport - DEBUG - [chan 28] Max packet in: 32768 bytes
+2026-11-24 14:06:42,621 - paramiko.transport - DEBUG - [chan 28] Max packet out: 32768 bytes
+2026-11-24 14:06:42,621 - paramiko.transport - DEBUG - Secsh channel 28 opened.
+2026-11-24 14:06:42,632 - paramiko.transport - DEBUG - [chan 28] Sesch channel 28 request ok
+2026-11-24 14:06:42,632 - paramiko.transport - DEBUG - [chan 28] EOF sent (28)
+2026-11-24 14:06:42,689 - paramiko.transport - DEBUG - [chan 28] EOF received (28)
+2026-11-24 14:06:42,689 - paramiko.transport - DEBUG - [chan 29] Max packet in: 32768 bytes
+2026-11-24 14:06:42,759 - paramiko.transport - DEBUG - [chan 29] Max packet out: 32768 bytes
+2026-11-24 14:06:42,759 - paramiko.transport - DEBUG - Secsh channel 29 opened.
+2026-11-24 14:06:42,773 - paramiko.transport - DEBUG - [chan 29] Sesch channel 29 request ok
+2026-11-24 14:06:42,773 - paramiko.transport - DEBUG - [chan 29] EOF sent (29)
+2026-11-24 14:06:42,819 - paramiko.transport - DEBUG - [chan 29] EOF received (29)
+2026-11-24 14:06:42,820 - paramiko.transport - DEBUG - [chan 30] Max packet in: 32768 bytes
+2026-11-24 14:06:42,880 - paramiko.transport - DEBUG - [chan 30] Max packet out: 32768 bytes
+2026-11-24 14:06:42,880 - paramiko.transport - DEBUG - Secsh channel 30 opened.
+2026-11-24 14:06:42,891 - paramiko.transport - DEBUG - [chan 30] Sesch channel 30 request ok
+2026-11-24 14:06:42,891 - paramiko.transport - DEBUG - [chan 30] EOF sent (30)
+2026-11-24 14:06:42,950 - paramiko.transport - DEBUG - [chan 30] EOF received (30)
+2026-11-24 14:06:42,952 - paramiko.transport - DEBUG - [chan 31] Max packet in: 32768 bytes
+2026-11-24 14:06:42,962 - paramiko.transport - DEBUG - [chan 31] Max packet out: 32768 bytes
+2026-11-24 14:06:42,962 - paramiko.transport - DEBUG - Secsh channel 31 opened.
+2026-11-24 14:06:42,973 - paramiko.transport - DEBUG - [chan 31] Sesch channel 31 request ok
+2026-11-24 14:06:42,974 - paramiko.transport - DEBUG - [chan 31] EOF sent (31)
+2026-11-24 14:06:43,032 - paramiko.transport - DEBUG - [chan 31] EOF received (31)
+2026-11-24 14:06:43,033 - paramiko.transport - DEBUG - [chan 32] Max packet in: 32768 bytes
+2026-11-24 14:06:43,047 - paramiko.transport - DEBUG - [chan 32] Max packet out: 32768 bytes
+2026-11-24 14:06:43,047 - paramiko.transport - DEBUG - Secsh channel 32 opened.
+2026-11-24 14:06:43,060 - paramiko.transport - DEBUG - [chan 32] Sesch channel 32 request ok
+2026-11-24 14:06:43,061 - paramiko.transport - DEBUG - [chan 32] EOF sent (32)
+2026-11-24 14:06:43,116 - paramiko.transport - DEBUG - [chan 32] EOF received (32)
+2026-11-24 14:06:43,117 - paramiko.transport - DEBUG - [chan 33] Max packet in: 32768 bytes
+2026-11-24 14:06:43,122 - paramiko.transport - DEBUG - [chan 33] Max packet out: 32768 bytes
+2026-11-24 14:06:43,123 - paramiko.transport - DEBUG - Secsh channel 33 opened.
+2026-11-24 14:06:43,136 - paramiko.transport - DEBUG - [chan 33] Sesch channel 33 request ok
+2026-11-24 14:06:43,136 - paramiko.transport - DEBUG - [chan 33] EOF sent (33)
+2026-11-24 14:06:43,195 - paramiko.transport - DEBUG - [chan 33] EOF received (33)
+2026-11-24 14:06:43,196 - paramiko.transport - DEBUG - [chan 34] Max packet in: 32768 bytes
+2026-11-24 14:06:43,207 - paramiko.transport - DEBUG - [chan 34] Max packet out: 32768 bytes
+2026-11-24 14:06:43,208 - paramiko.transport - DEBUG - Secsh channel 34 opened.
+2026-11-24 14:06:43,222 - paramiko.transport - DEBUG - [chan 34] Sesch channel 34 request ok
+2026-11-24 14:06:43,222 - paramiko.transport - DEBUG - [chan 34] EOF sent (34)
+2026-11-24 14:06:43,285 - paramiko.transport - DEBUG - [chan 34] EOF received (34)
+2026-11-24 14:06:43,286 - paramiko.transport - DEBUG - [chan 35] Max packet in: 32768 bytes
+2026-11-24 14:06:43,291 - paramiko.transport - DEBUG - [chan 35] Max packet out: 32768 bytes
+2026-11-24 14:06:43,291 - paramiko.transport - DEBUG - Secsh channel 35 opened.
+2026-11-24 14:06:43,304 - paramiko.transport - DEBUG - [chan 35] Sesch channel 35 request ok
+2026-11-24 14:06:43,305 - paramiko.transport - DEBUG - [chan 35] EOF sent (35)
+2026-11-24 14:06:43,364 - paramiko.transport - DEBUG - [chan 35] EOF received (35)
+2026-11-24 14:06:43,365 - paramiko.transport - DEBUG - [chan 36] Max packet in: 32768 bytes
+2026-11-24 14:06:43,371 - paramiko.transport - DEBUG - [chan 36] Max packet out: 32768 bytes
+2026-11-24 14:06:43,372 - paramiko.transport - DEBUG - Secsh channel 36 opened.
+2026-11-24 14:06:43,436 - paramiko.transport - DEBUG - [chan 36] Sesch channel 36 request ok
+2026-11-24 14:06:43,437 - paramiko.transport - DEBUG - [chan 36] EOF sent (36)
+2026-11-24 14:06:43,515 - paramiko.transport - DEBUG - [chan 36] EOF received (36)
+2026-11-24 14:06:43,515 - paramiko.transport - DEBUG - [chan 37] Max packet in: 32768 bytes
+2026-11-24 14:06:43,524 - paramiko.transport - DEBUG - [chan 37] Max packet out: 32768 bytes
+2026-11-24 14:06:43,524 - paramiko.transport - DEBUG - Secsh channel 37 opened.
+2026-11-24 14:06:43,536 - paramiko.transport - DEBUG - [chan 37] Sesch channel 37 request ok
+2026-11-24 14:06:43,537 - paramiko.transport - DEBUG - [chan 37] EOF sent (37)
+2026-11-24 14:06:43,637 - paramiko.transport - DEBUG - [chan 37] EOF received (37)
+2026-11-24 14:06:43,638 - paramiko.transport - DEBUG - [chan 38] Max packet in: 32768 bytes
+2026-11-24 14:06:43,643 - paramiko.transport - DEBUG - [chan 38] Max packet out: 32768 bytes
+2026-11-24 14:06:43,644 - paramiko.transport - DEBUG - Secsh channel 38 opened.
+2026-11-24 14:06:43,689 - paramiko.transport - DEBUG - [chan 38] Sesch channel 38 request ok
+2026-11-24 14:06:43,689 - paramiko.transport - DEBUG - [chan 38] EOF sent (38)
+2026-11-24 14:06:43,772 - paramiko.transport - DEBUG - [chan 38] EOF received (38)
+2026-11-24 14:06:43,774 - paramiko.transport - DEBUG - [chan 39] Max packet in: 32768 bytes
+2026-11-24 14:06:43,784 - paramiko.transport - DEBUG - [chan 39] Max packet out: 32768 bytes
+2026-11-24 14:06:43,784 - paramiko.transport - DEBUG - Secsh channel 39 opened.
+2026-11-24 14:06:43,795 - paramiko.transport - DEBUG - [chan 39] Sesch channel 39 request ok
+2026-11-24 14:06:43,795 - paramiko.transport - DEBUG - [chan 39] EOF sent (39)
+2026-11-24 14:06:43,851 - paramiko.transport - DEBUG - [chan 39] EOF received (39)
+2026-11-24 14:06:43,852 - paramiko.transport - DEBUG - [chan 40] Max packet in: 32768 bytes
+2026-11-24 14:06:43,910 - paramiko.transport - DEBUG - [chan 40] Max packet out: 32768 bytes
+2026-11-24 14:06:43,910 - paramiko.transport - DEBUG - Secsh channel 40 opened.
+2026-11-24 14:06:43,927 - paramiko.transport - DEBUG - [chan 40] Sesch channel 40 request ok
+2026-11-24 14:06:43,927 - paramiko.transport - DEBUG - [chan 40] EOF sent (40)
+2026-11-24 14:06:44,035 - paramiko.transport - DEBUG - [chan 40] EOF received (40)
+2026-11-24 14:06:44,036 - paramiko.transport - DEBUG - [chan 41] Max packet in: 32768 bytes
+2026-11-24 14:06:44,045 - paramiko.transport - DEBUG - [chan 41] Max packet out: 32768 bytes
+2026-11-24 14:06:44,046 - paramiko.transport - DEBUG - Secsh channel 41 opened.
+2026-11-24 14:06:44,069 - paramiko.transport - DEBUG - [chan 41] Sesch channel 41 request ok
+2026-11-24 14:06:44,070 - paramiko.transport - DEBUG - [chan 41] EOF sent (41)
+2026-11-24 14:06:44,166 - paramiko.transport - DEBUG - [chan 41] EOF received (41)
+2026-11-24 14:06:44,166 - paramiko.transport - DEBUG - [chan 42] Max packet in: 32768 bytes
+2026-11-24 14:06:44,171 - paramiko.transport - DEBUG - [chan 42] Max packet out: 32768 bytes
+2026-11-24 14:06:44,171 - paramiko.transport - DEBUG - Secsh channel 42 opened.
+2026-11-24 14:06:44,218 - paramiko.transport - DEBUG - [chan 42] Sesch channel 42 request ok
+2026-11-24 14:06:44,218 - paramiko.transport - DEBUG - [chan 42] EOF sent (42)
+2026-11-24 14:06:44,280 - paramiko.transport - DEBUG - [chan 42] EOF received (42)
+2026-11-24 14:06:44,280 - paramiko.transport - DEBUG - [chan 43] Max packet in: 32768 bytes
+2026-11-24 14:06:44,286 - paramiko.transport - DEBUG - [chan 43] Max packet out: 32768 bytes
+2026-11-24 14:06:44,286 - paramiko.transport - DEBUG - Secsh channel 43 opened.
+2026-11-24 14:06:44,296 - paramiko.transport - DEBUG - [chan 43] Sesch channel 43 request ok
+2026-11-24 14:06:44,296 - paramiko.transport - DEBUG - [chan 43] EOF sent (43)
+2026-11-24 14:06:44,366 - paramiko.transport - DEBUG - [chan 43] EOF received (43)
+2026-11-24 14:06:44,366 - paramiko.transport - DEBUG - [chan 44] Max packet in: 32768 bytes
+2026-11-24 14:06:44,372 - paramiko.transport - DEBUG - [chan 44] Max packet out: 32768 bytes
+2026-11-24 14:06:44,372 - paramiko.transport - DEBUG - Secsh channel 44 opened.
+2026-11-24 14:06:44,383 - paramiko.transport - DEBUG - [chan 44] Sesch channel 44 request ok
+2026-11-24 14:06:44,383 - paramiko.transport - DEBUG - [chan 44] EOF sent (44)
+2026-11-24 14:06:44,470 - paramiko.transport - DEBUG - [chan 44] EOF received (44)
+2026-11-24 14:06:44,470 - paramiko.transport - DEBUG - [chan 45] Max packet in: 32768 bytes
+2026-11-24 14:06:44,478 - paramiko.transport - DEBUG - [chan 45] Max packet out: 32768 bytes
+2026-11-24 14:06:44,478 - paramiko.transport - DEBUG - Secsh channel 45 opened.
+2026-11-24 14:06:44,500 - paramiko.transport - DEBUG - [chan 45] Sesch channel 45 request ok
+2026-11-24 14:06:44,500 - paramiko.transport - DEBUG - [chan 45] EOF sent (45)
+2026-11-24 14:06:44,599 - paramiko.transport - DEBUG - [chan 45] EOF received (45)
+2026-11-24 14:06:44,600 - paramiko.transport - DEBUG - [chan 46] Max packet in: 32768 bytes
+2026-11-24 14:06:44,608 - paramiko.transport - DEBUG - [chan 46] Max packet out: 32768 bytes
+2026-11-24 14:06:44,608 - paramiko.transport - DEBUG - Secsh channel 46 opened.
+2026-11-24 14:06:44,618 - paramiko.transport - DEBUG - [chan 46] Sesch channel 46 request ok
+2026-11-24 14:06:44,618 - paramiko.transport - DEBUG - [chan 46] EOF sent (46)
+2026-11-24 14:06:44,671 - paramiko.transport - DEBUG - [chan 46] EOF received (46)
+2026-11-24 14:06:44,672 - paramiko.transport - DEBUG - [chan 47] Max packet in: 32768 bytes
+2026-11-24 14:06:44,679 - paramiko.transport - DEBUG - [chan 47] Max packet out: 32768 bytes
+2026-11-24 14:06:44,679 - paramiko.transport - DEBUG - Secsh channel 47 opened.
+2026-11-24 14:06:44,692 - paramiko.transport - DEBUG - [chan 47] Sesch channel 47 request ok
+2026-11-24 14:06:44,692 - paramiko.transport - DEBUG - [chan 47] EOF sent (47)
+2026-11-24 14:06:44,746 - paramiko.transport - DEBUG - [chan 47] EOF received (47)
+2026-11-24 14:06:44,747 - paramiko.transport - DEBUG - [chan 48] Max packet in: 32768 bytes
+2026-11-24 14:06:44,757 - paramiko.transport - DEBUG - [chan 48] Max packet out: 32768 bytes
+2026-11-24 14:06:44,758 - paramiko.transport - DEBUG - Secsh channel 48 opened.
+2026-11-24 14:06:44,767 - paramiko.transport - DEBUG - [chan 48] Sesch channel 48 request ok
+2026-11-24 14:06:44,768 - paramiko.transport - DEBUG - [chan 48] EOF sent (48)
+2026-11-24 14:06:44,874 - paramiko.transport - DEBUG - [chan 48] EOF received (48)
+2026-11-24 14:06:44,874 - paramiko.transport - DEBUG - [chan 49] Max packet in: 32768 bytes
+2026-11-24 14:06:44,900 - paramiko.transport - DEBUG - [chan 49] Max packet out: 32768 bytes
+2026-11-24 14:06:44,900 - paramiko.transport - DEBUG - Secsh channel 49 opened.
+2026-11-24 14:06:44,912 - paramiko.transport - DEBUG - [chan 49] Sesch channel 49 request ok
+2026-11-24 14:06:44,912 - paramiko.transport - DEBUG - [chan 49] EOF sent (49)
+2026-11-24 14:06:45,012 - paramiko.transport - DEBUG - [chan 49] EOF received (49)
+2026-11-24 14:06:45,013 - root - INFO - AMSAT time:    2026-11-24T14:06:41.358
+2026-11-24 14:06:45,015 - root - INFO - Computer time: 2026-11-24T14:06:41.200
+2026-11-24 14:06:45,017 - root - INFO - Clock offset (AMSAT - computer): +0.158 s +/- 0.034 s (best of 50 samples)
+2026-11-24 14:06:45,023 - paramiko.transport - DEBUG - [chan 50] Max packet in: 32768 bytes
+2026-11-24 14:06:45,029 - paramiko.transport - DEBUG - [chan 50] Max packet out: 32768 bytes
+2026-11-24 14:06:45,029 - paramiko.transport - DEBUG - Secsh channel 50 opened.
+2026-11-24 14:06:45,042 - paramiko.transport - DEBUG - [chan 50] Sesch channel 50 request ok
+2026-11-24 14:06:47,744 - paramiko.transport - DEBUG - [chan 50] EOF received (50)
+2026-11-24 14:06:47,745 - paramiko.transport - DEBUG - [chan 50] EOF sent (50)
+2026-11-24 14:06:47,746 - root - INFO - /home/pi/CubeSatSim/telem: runs for 2.303 s on the AMSAT, 2.723 s round trip -> 0.420 s delay
+2026-11-24 14:06:47,748 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-24 14:06:56,088 - paramiko.transport - DEBUG - starting thread (client mode): 0x99b0ea50
+2026-11-24 14:06:56,089 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_5.1.0
+2026-11-24 14:06:56,287 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-24 14:06:56,287 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-24 14:06:56,304 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-24 14:06:56,304 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-24 14:06:56,304 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-24 14:06:56,305 - paramiko.transport - DEBUG - kex follows: False
+2026-11-24 14:06:56,306 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-24 14:06:56,306 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-24 14:06:56,306 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-24 14:06:56,306 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-24 14:06:56,306 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-24 14:06:56,306 - paramiko.transport - DEBUG - Compression: none
+2026-11-24 14:06:56,306 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-24 14:06:56,392 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-24 14:06:56,393 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-24 14:06:56,393 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-24 14:06:56,402 - paramiko.transport - DEBUG - userauth is OK
+2026-11-24 14:07:01,156 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-24 14:07:01,159 - root - INFO - Connected to 10.199.170.48
+2026-11-24 14:07:01,162 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-24 14:07:02,615 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-24 14:07:02,615 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-24 14:07:02,677 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-24 14:07:02,678 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-24 14:07:02,687 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-24 14:07:02,687 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-24 14:07:02,787 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-24 14:07:02,787 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-24 14:07:02,795 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-24 14:07:02,795 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-24 14:07:02,803 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-24 14:07:02,803 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-24 14:07:02,853 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-24 14:07:02,854 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-24 14:07:02,863 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-24 14:07:02,863 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-24 14:07:02,871 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-24 14:07:02,872 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-24 14:07:02,924 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-24 14:07:02,925 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-24 14:07:02,933 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-24 14:07:02,933 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-24 14:07:02,941 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-24 14:07:02,941 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-24 14:07:02,992 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-24 14:07:02,992 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-24 14:07:02,997 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-24 14:07:02,997 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-24 14:07:03,061 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-24 14:07:03,062 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-24 14:07:03,119 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-24 14:07:03,119 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-24 14:07:03,134 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-24 14:07:03,134 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-24 14:07:03,143 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-24 14:07:03,143 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-24 14:07:03,241 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-24 14:07:03,241 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-24 14:07:03,293 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-24 14:07:03,294 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-24 14:07:03,363 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-24 14:07:03,364 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-24 14:07:03,510 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-24 14:07:03,511 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-24 14:07:03,521 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-24 14:07:03,521 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-24 14:07:03,565 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-24 14:07:03,565 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-24 14:07:03,698 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-24 14:07:03,698 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-24 14:07:03,703 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-24 14:07:03,703 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-24 14:07:03,764 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-24 14:07:03,764 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-24 14:07:03,815 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-24 14:07:03,815 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-24 14:07:03,820 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-24 14:07:03,820 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-24 14:07:03,833 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-24 14:07:03,834 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-24 14:07:03,889 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-24 14:07:03,889 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-24 14:07:03,895 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-24 14:07:03,895 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-24 14:07:03,904 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-24 14:07:03,904 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-24 14:07:03,963 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-24 14:07:03,963 - paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+2026-11-24 14:07:03,968 - paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+2026-11-24 14:07:03,969 - paramiko.transport - DEBUG - Secsh channel 11 opened.
+2026-11-24 14:07:03,981 - paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+2026-11-24 14:07:03,982 - paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+2026-11-24 14:07:04,036 - paramiko.transport - DEBUG - [chan 11] EOF received (11)
+2026-11-24 14:07:04,036 - paramiko.transport - DEBUG - [chan 12] Max packet in: 32768 bytes
+2026-11-24 14:07:04,041 - paramiko.transport - DEBUG - [chan 12] Max packet out: 32768 bytes
+2026-11-24 14:07:04,041 - paramiko.transport - DEBUG - Secsh channel 12 opened.
+2026-11-24 14:07:04,060 - paramiko.transport - DEBUG - [chan 12] Sesch channel 12 request ok
+2026-11-24 14:07:04,060 - paramiko.transport - DEBUG - [chan 12] EOF sent (12)
+2026-11-24 14:07:04,136 - paramiko.transport - DEBUG - [chan 12] EOF received (12)
+2026-11-24 14:07:04,137 - paramiko.transport - DEBUG - [chan 13] Max packet in: 32768 bytes
+2026-11-24 14:07:04,143 - paramiko.transport - DEBUG - [chan 13] Max packet out: 32768 bytes
+2026-11-24 14:07:04,143 - paramiko.transport - DEBUG - Secsh channel 13 opened.
+2026-11-24 14:07:04,155 - paramiko.transport - DEBUG - [chan 13] Sesch channel 13 request ok
+2026-11-24 14:07:04,155 - paramiko.transport - DEBUG - [chan 13] EOF sent (13)
+2026-11-24 14:07:04,229 - paramiko.transport - DEBUG - [chan 13] EOF received (13)
+2026-11-24 14:07:04,229 - paramiko.transport - DEBUG - [chan 14] Max packet in: 32768 bytes
+2026-11-24 14:07:04,238 - paramiko.transport - DEBUG - [chan 14] Max packet out: 32768 bytes
+2026-11-24 14:07:04,238 - paramiko.transport - DEBUG - Secsh channel 14 opened.
+2026-11-24 14:07:04,257 - paramiko.transport - DEBUG - [chan 14] Sesch channel 14 request ok
+2026-11-24 14:07:04,258 - paramiko.transport - DEBUG - [chan 14] EOF sent (14)
+2026-11-24 14:07:04,319 - paramiko.transport - DEBUG - [chan 14] EOF received (14)
+2026-11-24 14:07:04,320 - paramiko.transport - DEBUG - [chan 15] Max packet in: 32768 bytes
+2026-11-24 14:07:04,327 - paramiko.transport - DEBUG - [chan 15] Max packet out: 32768 bytes
+2026-11-24 14:07:04,327 - paramiko.transport - DEBUG - Secsh channel 15 opened.
+2026-11-24 14:07:04,346 - paramiko.transport - DEBUG - [chan 15] Sesch channel 15 request ok
+2026-11-24 14:07:04,347 - paramiko.transport - DEBUG - [chan 15] EOF sent (15)
+2026-11-24 14:07:04,406 - paramiko.transport - DEBUG - [chan 15] EOF received (15)
+2026-11-24 14:07:04,407 - paramiko.transport - DEBUG - [chan 16] Max packet in: 32768 bytes
+2026-11-24 14:07:04,415 - paramiko.transport - DEBUG - [chan 16] Max packet out: 32768 bytes
+2026-11-24 14:07:04,415 - paramiko.transport - DEBUG - Secsh channel 16 opened.
+2026-11-24 14:07:04,430 - paramiko.transport - DEBUG - [chan 16] Sesch channel 16 request ok
+2026-11-24 14:07:04,431 - paramiko.transport - DEBUG - [chan 16] EOF sent (16)
+2026-11-24 14:07:04,490 - paramiko.transport - DEBUG - [chan 16] EOF received (16)
+2026-11-24 14:07:04,491 - paramiko.transport - DEBUG - [chan 17] Max packet in: 32768 bytes
+2026-11-24 14:07:04,502 - paramiko.transport - DEBUG - [chan 17] Max packet out: 32768 bytes
+2026-11-24 14:07:04,502 - paramiko.transport - DEBUG - Secsh channel 17 opened.
+2026-11-24 14:07:04,517 - paramiko.transport - DEBUG - [chan 17] Sesch channel 17 request ok
+2026-11-24 14:07:04,518 - paramiko.transport - DEBUG - [chan 17] EOF sent (17)
+2026-11-24 14:07:04,579 - paramiko.transport - DEBUG - [chan 17] EOF received (17)
+2026-11-24 14:07:04,579 - paramiko.transport - DEBUG - [chan 18] Max packet in: 32768 bytes
+2026-11-24 14:07:04,589 - paramiko.transport - DEBUG - [chan 18] Max packet out: 32768 bytes
+2026-11-24 14:07:04,590 - paramiko.transport - DEBUG - Secsh channel 18 opened.
+2026-11-24 14:07:04,607 - paramiko.transport - DEBUG - [chan 18] Sesch channel 18 request ok
+2026-11-24 14:07:04,608 - paramiko.transport - DEBUG - [chan 18] EOF sent (18)
+2026-11-24 14:07:04,684 - paramiko.transport - DEBUG - [chan 18] EOF received (18)
+2026-11-24 14:07:04,685 - paramiko.transport - DEBUG - [chan 19] Max packet in: 32768 bytes
+2026-11-24 14:07:04,690 - paramiko.transport - DEBUG - [chan 19] Max packet out: 32768 bytes
+2026-11-24 14:07:04,691 - paramiko.transport - DEBUG - Secsh channel 19 opened.
+2026-11-24 14:07:04,704 - paramiko.transport - DEBUG - [chan 19] Sesch channel 19 request ok
+2026-11-24 14:07:04,705 - paramiko.transport - DEBUG - [chan 19] EOF sent (19)
+2026-11-24 14:07:04,784 - paramiko.transport - DEBUG - [chan 19] EOF received (19)
+2026-11-24 14:07:04,784 - paramiko.transport - DEBUG - [chan 20] Max packet in: 32768 bytes
+2026-11-24 14:07:04,791 - paramiko.transport - DEBUG - [chan 20] Max packet out: 32768 bytes
+2026-11-24 14:07:04,792 - paramiko.transport - DEBUG - Secsh channel 20 opened.
+2026-11-24 14:07:04,801 - paramiko.transport - DEBUG - [chan 20] Sesch channel 20 request ok
+2026-11-24 14:07:04,801 - paramiko.transport - DEBUG - [chan 20] EOF sent (20)
+2026-11-24 14:07:04,911 - paramiko.transport - DEBUG - [chan 20] EOF received (20)
+2026-11-24 14:07:04,912 - paramiko.transport - DEBUG - [chan 21] Max packet in: 32768 bytes
+2026-11-24 14:07:04,922 - paramiko.transport - DEBUG - [chan 21] Max packet out: 32768 bytes
+2026-11-24 14:07:04,922 - paramiko.transport - DEBUG - Secsh channel 21 opened.
+2026-11-24 14:07:04,940 - paramiko.transport - DEBUG - [chan 21] Sesch channel 21 request ok
+2026-11-24 14:07:04,940 - paramiko.transport - DEBUG - [chan 21] EOF sent (21)
+2026-11-24 14:07:05,028 - paramiko.transport - DEBUG - [chan 21] EOF received (21)
+2026-11-24 14:07:05,028 - paramiko.transport - DEBUG - [chan 22] Max packet in: 32768 bytes
+2026-11-24 14:07:05,045 - paramiko.transport - DEBUG - [chan 22] Max packet out: 32768 bytes
+2026-11-24 14:07:05,045 - paramiko.transport - DEBUG - Secsh channel 22 opened.
+2026-11-24 14:07:05,114 - paramiko.transport - DEBUG - [chan 22] Sesch channel 22 request ok
+2026-11-24 14:07:05,115 - paramiko.transport - DEBUG - [chan 22] EOF sent (22)
+2026-11-24 14:07:05,160 - paramiko.transport - DEBUG - [chan 22] EOF received (22)
+2026-11-24 14:07:05,161 - paramiko.transport - DEBUG - [chan 23] Max packet in: 32768 bytes
+2026-11-24 14:07:05,167 - paramiko.transport - DEBUG - [chan 23] Max packet out: 32768 bytes
+2026-11-24 14:07:05,167 - paramiko.transport - DEBUG - Secsh channel 23 opened.
+2026-11-24 14:07:05,177 - paramiko.transport - DEBUG - [chan 23] Sesch channel 23 request ok
+2026-11-24 14:07:05,177 - paramiko.transport - DEBUG - [chan 23] EOF sent (23)
+2026-11-24 14:07:05,182 - paramiko.transport - DEBUG - Ignoring message for dead channel 22
+2026-11-24 14:07:05,183 - paramiko.transport - DEBUG - Ignoring message for dead channel 22
+2026-11-24 14:07:05,235 - paramiko.transport - DEBUG - [chan 23] EOF received (23)
+2026-11-24 14:07:05,236 - paramiko.transport - DEBUG - [chan 24] Max packet in: 32768 bytes
+2026-11-24 14:07:05,242 - paramiko.transport - DEBUG - [chan 24] Max packet out: 32768 bytes
+2026-11-24 14:07:05,243 - paramiko.transport - DEBUG - Secsh channel 24 opened.
+2026-11-24 14:07:05,304 - paramiko.transport - DEBUG - [chan 24] Sesch channel 24 request ok
+2026-11-24 14:07:05,305 - paramiko.transport - DEBUG - [chan 24] EOF sent (24)
+2026-11-24 14:07:05,364 - paramiko.transport - DEBUG - [chan 24] EOF received (24)
+2026-11-24 14:07:05,365 - paramiko.transport - DEBUG - [chan 25] Max packet in: 32768 bytes
+2026-11-24 14:07:05,375 - paramiko.transport - DEBUG - [chan 25] Max packet out: 32768 bytes
+2026-11-24 14:07:05,375 - paramiko.transport - DEBUG - Secsh channel 25 opened.
+2026-11-24 14:07:05,384 - paramiko.transport - DEBUG - [chan 25] Sesch channel 25 request ok
+2026-11-24 14:07:05,385 - paramiko.transport - DEBUG - [chan 25] EOF sent (25)
+2026-11-24 14:07:05,460 - paramiko.transport - DEBUG - [chan 25] EOF received (25)
+2026-11-24 14:07:05,461 - paramiko.transport - DEBUG - [chan 26] Max packet in: 32768 bytes
+2026-11-24 14:07:05,490 - paramiko.transport - DEBUG - [chan 26] Max packet out: 32768 bytes
+2026-11-24 14:07:05,490 - paramiko.transport - DEBUG - Secsh channel 26 opened.
+2026-11-24 14:07:05,553 - paramiko.transport - DEBUG - [chan 26] Sesch channel 26 request ok
+2026-11-24 14:07:05,553 - paramiko.transport - DEBUG - [chan 26] EOF sent (26)
+2026-11-24 14:07:05,637 - paramiko.transport - DEBUG - [chan 26] EOF received (26)
+2026-11-24 14:07:05,638 - paramiko.transport - DEBUG - [chan 27] Max packet in: 32768 bytes
+2026-11-24 14:07:05,647 - paramiko.transport - DEBUG - [chan 27] Max packet out: 32768 bytes
+2026-11-24 14:07:05,648 - paramiko.transport - DEBUG - Secsh channel 27 opened.
+2026-11-24 14:07:05,660 - paramiko.transport - DEBUG - [chan 27] Sesch channel 27 request ok
+2026-11-24 14:07:05,661 - paramiko.transport - DEBUG - [chan 27] EOF sent (27)
+2026-11-24 14:07:05,791 - paramiko.transport - DEBUG - [chan 27] EOF received (27)
+2026-11-24 14:07:05,792 - paramiko.transport - DEBUG - [chan 28] Max packet in: 32768 bytes
+2026-11-24 14:07:05,881 - paramiko.transport - DEBUG - [chan 28] Max packet out: 32768 bytes
+2026-11-24 14:07:05,881 - paramiko.transport - DEBUG - Secsh channel 28 opened.
+2026-11-24 14:07:05,898 - paramiko.transport - DEBUG - [chan 28] Sesch channel 28 request ok
+2026-11-24 14:07:05,898 - paramiko.transport - DEBUG - [chan 28] EOF sent (28)
+2026-11-24 14:07:06,032 - paramiko.transport - DEBUG - [chan 28] EOF received (28)
+2026-11-24 14:07:06,033 - paramiko.transport - DEBUG - [chan 29] Max packet in: 32768 bytes
+2026-11-24 14:07:06,037 - paramiko.transport - DEBUG - [chan 29] Max packet out: 32768 bytes
+2026-11-24 14:07:06,037 - paramiko.transport - DEBUG - Secsh channel 29 opened.
+2026-11-24 14:07:06,053 - paramiko.transport - DEBUG - [chan 29] Sesch channel 29 request ok
+2026-11-24 14:07:06,053 - paramiko.transport - DEBUG - [chan 29] EOF sent (29)
+2026-11-24 14:07:06,104 - paramiko.transport - DEBUG - [chan 29] EOF received (29)
+2026-11-24 14:07:06,104 - paramiko.transport - DEBUG - [chan 30] Max packet in: 32768 bytes
+2026-11-24 14:07:06,115 - paramiko.transport - DEBUG - [chan 30] Max packet out: 32768 bytes
+2026-11-24 14:07:06,115 - paramiko.transport - DEBUG - Secsh channel 30 opened.
+2026-11-24 14:07:06,123 - paramiko.transport - DEBUG - [chan 30] Sesch channel 30 request ok
+2026-11-24 14:07:06,124 - paramiko.transport - DEBUG - [chan 30] EOF sent (30)
+2026-11-24 14:07:06,175 - paramiko.transport - DEBUG - [chan 30] EOF received (30)
+2026-11-24 14:07:06,175 - paramiko.transport - DEBUG - [chan 31] Max packet in: 32768 bytes
+2026-11-24 14:07:06,183 - paramiko.transport - DEBUG - [chan 31] Max packet out: 32768 bytes
+2026-11-24 14:07:06,183 - paramiko.transport - DEBUG - Secsh channel 31 opened.
+2026-11-24 14:07:06,206 - paramiko.transport - DEBUG - [chan 31] Sesch channel 31 request ok
+2026-11-24 14:07:06,206 - paramiko.transport - DEBUG - [chan 31] EOF sent (31)
+2026-11-24 14:07:06,280 - paramiko.transport - DEBUG - [chan 31] EOF received (31)
+2026-11-24 14:07:06,280 - paramiko.transport - DEBUG - [chan 32] Max packet in: 32768 bytes
+2026-11-24 14:07:06,292 - paramiko.transport - DEBUG - [chan 32] Max packet out: 32768 bytes
+2026-11-24 14:07:06,292 - paramiko.transport - DEBUG - Secsh channel 32 opened.
+2026-11-24 14:07:06,302 - paramiko.transport - DEBUG - [chan 32] Sesch channel 32 request ok
+2026-11-24 14:07:06,302 - paramiko.transport - DEBUG - [chan 32] EOF sent (32)
+2026-11-24 14:07:06,354 - paramiko.transport - DEBUG - [chan 32] EOF received (32)
+2026-11-24 14:07:06,355 - paramiko.transport - DEBUG - [chan 33] Max packet in: 32768 bytes
+2026-11-24 14:07:06,361 - paramiko.transport - DEBUG - [chan 33] Max packet out: 32768 bytes
+2026-11-24 14:07:06,362 - paramiko.transport - DEBUG - Secsh channel 33 opened.
+2026-11-24 14:07:06,431 - paramiko.transport - DEBUG - [chan 33] Sesch channel 33 request ok
+2026-11-24 14:07:06,432 - paramiko.transport - DEBUG - [chan 33] EOF sent (33)
+2026-11-24 14:07:06,508 - paramiko.transport - DEBUG - [chan 33] EOF received (33)
+2026-11-24 14:07:06,509 - paramiko.transport - DEBUG - [chan 34] Max packet in: 32768 bytes
+2026-11-24 14:07:06,516 - paramiko.transport - DEBUG - [chan 34] Max packet out: 32768 bytes
+2026-11-24 14:07:06,516 - paramiko.transport - DEBUG - Secsh channel 34 opened.
+2026-11-24 14:07:06,528 - paramiko.transport - DEBUG - [chan 34] Sesch channel 34 request ok
+2026-11-24 14:07:06,529 - paramiko.transport - DEBUG - [chan 34] EOF sent (34)
+2026-11-24 14:07:06,644 - paramiko.transport - DEBUG - [chan 34] EOF received (34)
+2026-11-24 14:07:06,646 - paramiko.transport - DEBUG - [chan 35] Max packet in: 32768 bytes
+2026-11-24 14:07:06,660 - paramiko.transport - DEBUG - [chan 35] Max packet out: 32768 bytes
+2026-11-24 14:07:06,660 - paramiko.transport - DEBUG - Secsh channel 35 opened.
+2026-11-24 14:07:06,670 - paramiko.transport - DEBUG - [chan 35] Sesch channel 35 request ok
+2026-11-24 14:07:06,671 - paramiko.transport - DEBUG - [chan 35] EOF sent (35)
+2026-11-24 14:07:06,771 - paramiko.transport - DEBUG - [chan 35] EOF received (35)
+2026-11-24 14:07:06,772 - paramiko.transport - DEBUG - [chan 36] Max packet in: 32768 bytes
+2026-11-24 14:07:06,778 - paramiko.transport - DEBUG - [chan 36] Max packet out: 32768 bytes
+2026-11-24 14:07:06,778 - paramiko.transport - DEBUG - Secsh channel 36 opened.
+2026-11-24 14:07:06,792 - paramiko.transport - DEBUG - [chan 36] Sesch channel 36 request ok
+2026-11-24 14:07:06,792 - paramiko.transport - DEBUG - [chan 36] EOF sent (36)
+2026-11-24 14:07:06,892 - paramiko.transport - DEBUG - [chan 36] EOF received (36)
+2026-11-24 14:07:06,892 - paramiko.transport - DEBUG - [chan 37] Max packet in: 32768 bytes
+2026-11-24 14:07:06,905 - paramiko.transport - DEBUG - [chan 37] Max packet out: 32768 bytes
+2026-11-24 14:07:06,906 - paramiko.transport - DEBUG - Secsh channel 37 opened.
+2026-11-24 14:07:06,921 - paramiko.transport - DEBUG - [chan 37] Sesch channel 37 request ok
+2026-11-24 14:07:06,921 - paramiko.transport - DEBUG - [chan 37] EOF sent (37)
+2026-11-24 14:07:07,016 - paramiko.transport - DEBUG - [chan 37] EOF received (37)
+2026-11-24 14:07:07,016 - paramiko.transport - DEBUG - [chan 38] Max packet in: 32768 bytes
+2026-11-24 14:07:07,024 - paramiko.transport - DEBUG - [chan 38] Max packet out: 32768 bytes
+2026-11-24 14:07:07,024 - paramiko.transport - DEBUG - Secsh channel 38 opened.
+2026-11-24 14:07:07,123 - paramiko.transport - DEBUG - [chan 38] Sesch channel 38 request ok
+2026-11-24 14:07:07,123 - paramiko.transport - DEBUG - [chan 38] EOF sent (38)
+2026-11-24 14:07:07,229 - paramiko.transport - DEBUG - [chan 38] EOF received (38)
+2026-11-24 14:07:07,230 - paramiko.transport - DEBUG - [chan 39] Max packet in: 32768 bytes
+2026-11-24 14:07:07,247 - paramiko.transport - DEBUG - [chan 39] Max packet out: 32768 bytes
+2026-11-24 14:07:07,247 - paramiko.transport - DEBUG - Secsh channel 39 opened.
+2026-11-24 14:07:07,260 - paramiko.transport - DEBUG - [chan 39] Sesch channel 39 request ok
+2026-11-24 14:07:07,261 - paramiko.transport - DEBUG - [chan 39] EOF sent (39)
+2026-11-24 14:07:07,313 - paramiko.transport - DEBUG - [chan 39] EOF received (39)
+2026-11-24 14:07:07,314 - paramiko.transport - DEBUG - [chan 40] Max packet in: 32768 bytes
+2026-11-24 14:07:07,320 - paramiko.transport - DEBUG - [chan 40] Max packet out: 32768 bytes
+2026-11-24 14:07:07,321 - paramiko.transport - DEBUG - Secsh channel 40 opened.
+2026-11-24 14:07:07,386 - paramiko.transport - DEBUG - [chan 40] Sesch channel 40 request ok
+2026-11-24 14:07:07,386 - paramiko.transport - DEBUG - [chan 40] EOF sent (40)
+2026-11-24 14:07:07,438 - paramiko.transport - DEBUG - [chan 40] EOF received (40)
+2026-11-24 14:07:07,438 - paramiko.transport - DEBUG - [chan 41] Max packet in: 32768 bytes
+2026-11-24 14:07:07,465 - paramiko.transport - DEBUG - [chan 41] Max packet out: 32768 bytes
+2026-11-24 14:07:07,465 - paramiko.transport - DEBUG - Secsh channel 41 opened.
+2026-11-24 14:07:07,476 - paramiko.transport - DEBUG - [chan 41] Sesch channel 41 request ok
+2026-11-24 14:07:07,476 - paramiko.transport - DEBUG - [chan 41] EOF sent (41)
+2026-11-24 14:07:07,527 - paramiko.transport - DEBUG - [chan 41] EOF received (41)
+2026-11-24 14:07:07,528 - paramiko.transport - DEBUG - [chan 42] Max packet in: 32768 bytes
+2026-11-24 14:07:07,540 - paramiko.transport - DEBUG - [chan 42] Max packet out: 32768 bytes
+2026-11-24 14:07:07,540 - paramiko.transport - DEBUG - Secsh channel 42 opened.
+2026-11-24 14:07:07,548 - paramiko.transport - DEBUG - [chan 42] Sesch channel 42 request ok
+2026-11-24 14:07:07,549 - paramiko.transport - DEBUG - [chan 42] EOF sent (42)
+2026-11-24 14:07:07,600 - paramiko.transport - DEBUG - [chan 42] EOF received (42)
+2026-11-24 14:07:07,601 - paramiko.transport - DEBUG - [chan 43] Max packet in: 32768 bytes
+2026-11-24 14:07:07,609 - paramiko.transport - DEBUG - [chan 43] Max packet out: 32768 bytes
+2026-11-24 14:07:07,610 - paramiko.transport - DEBUG - Secsh channel 43 opened.
+2026-11-24 14:07:07,675 - paramiko.transport - DEBUG - [chan 43] Sesch channel 43 request ok
+2026-11-24 14:07:07,675 - paramiko.transport - DEBUG - [chan 43] EOF sent (43)
+2026-11-24 14:07:07,729 - paramiko.transport - DEBUG - [chan 43] EOF received (43)
+2026-11-24 14:07:07,730 - paramiko.transport - DEBUG - [chan 44] Max packet in: 32768 bytes
+2026-11-24 14:07:07,742 - paramiko.transport - DEBUG - [chan 44] Max packet out: 32768 bytes
+2026-11-24 14:07:07,742 - paramiko.transport - DEBUG - Secsh channel 44 opened.
+2026-11-24 14:07:07,753 - paramiko.transport - DEBUG - [chan 44] Sesch channel 44 request ok
+2026-11-24 14:07:07,753 - paramiko.transport - DEBUG - [chan 44] EOF sent (44)
+2026-11-24 14:07:07,811 - paramiko.transport - DEBUG - [chan 44] EOF received (44)
+2026-11-24 14:07:07,813 - paramiko.transport - DEBUG - [chan 45] Max packet in: 32768 bytes
+2026-11-24 14:07:07,826 - paramiko.transport - DEBUG - [chan 45] Max packet out: 32768 bytes
+2026-11-24 14:07:07,827 - paramiko.transport - DEBUG - Secsh channel 45 opened.
+2026-11-24 14:07:07,838 - paramiko.transport - DEBUG - [chan 45] Sesch channel 45 request ok
+2026-11-24 14:07:07,839 - paramiko.transport - DEBUG - [chan 45] EOF sent (45)
+2026-11-24 14:07:07,913 - paramiko.transport - DEBUG - [chan 45] EOF received (45)
+2026-11-24 14:07:07,914 - paramiko.transport - DEBUG - [chan 46] Max packet in: 32768 bytes
+2026-11-24 14:07:07,934 - paramiko.transport - DEBUG - [chan 46] Max packet out: 32768 bytes
+2026-11-24 14:07:07,934 - paramiko.transport - DEBUG - Secsh channel 46 opened.
+2026-11-24 14:07:07,963 - paramiko.transport - DEBUG - [chan 46] Sesch channel 46 request ok
+2026-11-24 14:07:07,963 - paramiko.transport - DEBUG - [chan 46] EOF sent (46)
+2026-11-24 14:07:08,057 - paramiko.transport - DEBUG - [chan 46] EOF received (46)
+2026-11-24 14:07:08,057 - paramiko.transport - DEBUG - [chan 47] Max packet in: 32768 bytes
+2026-11-24 14:07:08,069 - paramiko.transport - DEBUG - [chan 47] Max packet out: 32768 bytes
+2026-11-24 14:07:08,069 - paramiko.transport - DEBUG - Secsh channel 47 opened.
+2026-11-24 14:07:08,133 - paramiko.transport - DEBUG - [chan 47] Sesch channel 47 request ok
+2026-11-24 14:07:08,133 - paramiko.transport - DEBUG - [chan 47] EOF sent (47)
+2026-11-24 14:07:08,184 - paramiko.transport - DEBUG - [chan 47] EOF received (47)
+2026-11-24 14:07:08,185 - paramiko.transport - DEBUG - [chan 48] Max packet in: 32768 bytes
+2026-11-24 14:07:08,206 - paramiko.transport - DEBUG - [chan 48] Max packet out: 32768 bytes
+2026-11-24 14:07:08,206 - paramiko.transport - DEBUG - Secsh channel 48 opened.
+2026-11-24 14:07:08,221 - paramiko.transport - DEBUG - [chan 48] Sesch channel 48 request ok
+2026-11-24 14:07:08,221 - paramiko.transport - DEBUG - [chan 48] EOF sent (48)
+2026-11-24 14:07:08,277 - paramiko.transport - DEBUG - [chan 48] EOF received (48)
+2026-11-24 14:07:08,278 - paramiko.transport - DEBUG - [chan 49] Max packet in: 32768 bytes
+2026-11-24 14:07:08,285 - paramiko.transport - DEBUG - [chan 49] Max packet out: 32768 bytes
+2026-11-24 14:07:08,285 - paramiko.transport - DEBUG - Secsh channel 49 opened.
+2026-11-24 14:07:08,346 - paramiko.transport - DEBUG - [chan 49] Sesch channel 49 request ok
+2026-11-24 14:07:08,347 - paramiko.transport - DEBUG - [chan 49] EOF sent (49)
+2026-11-24 14:07:08,445 - paramiko.transport - DEBUG - [chan 49] EOF received (49)
+2026-11-24 14:07:08,445 - paramiko.transport - DEBUG - [chan 50] Max packet in: 32768 bytes
+2026-11-24 14:07:08,451 - paramiko.transport - DEBUG - [chan 50] Max packet out: 32768 bytes
+2026-11-24 14:07:08,452 - paramiko.transport - DEBUG - Secsh channel 50 opened.
+2026-11-24 14:07:08,472 - paramiko.transport - DEBUG - [chan 50] Sesch channel 50 request ok
+2026-11-24 14:07:08,473 - paramiko.transport - DEBUG - [chan 50] EOF sent (50)
+2026-11-24 14:07:08,577 - paramiko.transport - DEBUG - [chan 50] EOF received (50)
+2026-11-24 14:07:08,578 - paramiko.transport - DEBUG - [chan 51] Max packet in: 32768 bytes
+2026-11-24 14:07:08,632 - paramiko.transport - DEBUG - [chan 51] Max packet out: 32768 bytes
+2026-11-24 14:07:08,632 - paramiko.transport - DEBUG - Secsh channel 51 opened.
+2026-11-24 14:07:08,674 - paramiko.transport - DEBUG - [chan 51] Sesch channel 51 request ok
+2026-11-24 14:07:08,674 - paramiko.transport - DEBUG - [chan 51] EOF sent (51)
+2026-11-24 14:07:08,755 - paramiko.transport - DEBUG - [chan 51] EOF received (51)
+2026-11-24 14:07:08,755 - paramiko.transport - DEBUG - [chan 52] Max packet in: 32768 bytes
+2026-11-24 14:07:08,768 - paramiko.transport - DEBUG - [chan 52] Max packet out: 32768 bytes
+2026-11-24 14:07:08,768 - paramiko.transport - DEBUG - Secsh channel 52 opened.
+2026-11-24 14:07:08,789 - paramiko.transport - DEBUG - [chan 52] Sesch channel 52 request ok
+2026-11-24 14:07:08,790 - paramiko.transport - DEBUG - [chan 52] EOF sent (52)
+2026-11-24 14:07:08,848 - paramiko.transport - DEBUG - [chan 52] EOF received (52)
+2026-11-24 14:07:08,849 - paramiko.transport - DEBUG - [chan 53] Max packet in: 32768 bytes
+2026-11-24 14:07:08,856 - paramiko.transport - DEBUG - [chan 53] Max packet out: 32768 bytes
+2026-11-24 14:07:08,856 - paramiko.transport - DEBUG - Secsh channel 53 opened.
+2026-11-24 14:07:08,867 - paramiko.transport - DEBUG - [chan 53] Sesch channel 53 request ok
+2026-11-24 14:07:08,868 - paramiko.transport - DEBUG - [chan 53] EOF sent (53)
+2026-11-24 14:07:08,881 - paramiko.transport - DEBUG - Ignoring message for dead channel 52
+2026-11-24 14:07:08,882 - paramiko.transport - DEBUG - Ignoring message for dead channel 52
+2026-11-24 14:07:08,981 - paramiko.transport - DEBUG - [chan 53] EOF received (53)
+2026-11-24 14:07:08,981 - paramiko.transport - DEBUG - [chan 54] Max packet in: 32768 bytes
+2026-11-24 14:07:08,987 - paramiko.transport - DEBUG - [chan 54] Max packet out: 32768 bytes
+2026-11-24 14:07:08,987 - paramiko.transport - DEBUG - Secsh channel 54 opened.
+2026-11-24 14:07:08,997 - paramiko.transport - DEBUG - [chan 54] Sesch channel 54 request ok
+2026-11-24 14:07:08,998 - paramiko.transport - DEBUG - [chan 54] EOF sent (54)
+2026-11-24 14:07:09,093 - paramiko.transport - DEBUG - [chan 54] EOF received (54)
+2026-11-24 14:07:09,094 - paramiko.transport - DEBUG - [chan 55] Max packet in: 32768 bytes
+2026-11-24 14:07:09,100 - paramiko.transport - DEBUG - [chan 55] Max packet out: 32768 bytes
+2026-11-24 14:07:09,100 - paramiko.transport - DEBUG - Secsh channel 55 opened.
+2026-11-24 14:07:09,112 - paramiko.transport - DEBUG - [chan 55] Sesch channel 55 request ok
+2026-11-24 14:07:09,112 - paramiko.transport - DEBUG - [chan 55] EOF sent (55)
+2026-11-24 14:07:09,164 - paramiko.transport - DEBUG - [chan 55] EOF received (55)
+2026-11-24 14:07:09,165 - paramiko.transport - DEBUG - [chan 56] Max packet in: 32768 bytes
+2026-11-24 14:07:09,172 - paramiko.transport - DEBUG - [chan 56] Max packet out: 32768 bytes
+2026-11-24 14:07:09,173 - paramiko.transport - DEBUG - Secsh channel 56 opened.
+2026-11-24 14:07:09,187 - paramiko.transport - DEBUG - [chan 56] Sesch channel 56 request ok
+2026-11-24 14:07:09,187 - paramiko.transport - DEBUG - [chan 56] EOF sent (56)
+2026-11-24 14:07:09,244 - paramiko.transport - DEBUG - [chan 56] EOF received (56)
+2026-11-24 14:07:09,244 - paramiko.transport - DEBUG - [chan 57] Max packet in: 32768 bytes
+2026-11-24 14:07:09,259 - paramiko.transport - DEBUG - [chan 57] Max packet out: 32768 bytes
+2026-11-24 14:07:09,259 - paramiko.transport - DEBUG - Secsh channel 57 opened.
+2026-11-24 14:07:09,274 - paramiko.transport - DEBUG - [chan 57] Sesch channel 57 request ok
+2026-11-24 14:07:09,274 - paramiko.transport - DEBUG - [chan 57] EOF sent (57)
+2026-11-24 14:07:09,325 - paramiko.transport - DEBUG - [chan 57] EOF received (57)
+2026-11-24 14:07:09,326 - paramiko.transport - DEBUG - [chan 58] Max packet in: 32768 bytes
+2026-11-24 14:07:09,390 - paramiko.transport - DEBUG - [chan 58] Max packet out: 32768 bytes
+2026-11-24 14:07:09,390 - paramiko.transport - DEBUG - Secsh channel 58 opened.
+2026-11-24 14:07:09,400 - paramiko.transport - DEBUG - [chan 58] Sesch channel 58 request ok
+2026-11-24 14:07:09,400 - paramiko.transport - DEBUG - [chan 58] EOF sent (58)
+2026-11-24 14:07:09,460 - paramiko.transport - DEBUG - [chan 58] EOF received (58)
+2026-11-24 14:07:09,460 - paramiko.transport - DEBUG - [chan 59] Max packet in: 32768 bytes
+2026-11-24 14:07:09,467 - paramiko.transport - DEBUG - [chan 59] Max packet out: 32768 bytes
+2026-11-24 14:07:09,467 - paramiko.transport - DEBUG - Secsh channel 59 opened.
+2026-11-24 14:07:09,523 - paramiko.transport - DEBUG - [chan 59] Sesch channel 59 request ok
+2026-11-24 14:07:09,524 - paramiko.transport - DEBUG - [chan 59] EOF sent (59)
+2026-11-24 14:07:09,576 - paramiko.transport - DEBUG - [chan 59] EOF received (59)
+2026-11-24 14:07:09,577 - paramiko.transport - DEBUG - [chan 60] Max packet in: 32768 bytes
+2026-11-24 14:07:09,585 - paramiko.transport - DEBUG - [chan 60] Max packet out: 32768 bytes
+2026-11-24 14:07:09,585 - paramiko.transport - DEBUG - Secsh channel 60 opened.
+2026-11-24 14:07:09,598 - paramiko.transport - DEBUG - [chan 60] Sesch channel 60 request ok
+2026-11-24 14:07:09,599 - paramiko.transport - DEBUG - [chan 60] EOF sent (60)
+2026-11-24 14:07:09,654 - paramiko.transport - DEBUG - [chan 60] EOF received (60)
+2026-11-24 14:07:09,655 - paramiko.transport - DEBUG - [chan 61] Max packet in: 32768 bytes
+2026-11-24 14:07:09,713 - paramiko.transport - DEBUG - [chan 61] Max packet out: 32768 bytes
+2026-11-24 14:07:09,713 - paramiko.transport - DEBUG - Secsh channel 61 opened.
+2026-11-24 14:07:09,723 - paramiko.transport - DEBUG - [chan 61] Sesch channel 61 request ok
+2026-11-24 14:07:09,724 - paramiko.transport - DEBUG - [chan 61] EOF sent (61)
+2026-11-24 14:07:09,832 - paramiko.transport - DEBUG - [chan 61] EOF received (61)
+2026-11-24 14:07:09,834 - paramiko.transport - DEBUG - [chan 62] Max packet in: 32768 bytes
+2026-11-24 14:07:09,843 - paramiko.transport - DEBUG - [chan 62] Max packet out: 32768 bytes
+2026-11-24 14:07:09,843 - paramiko.transport - DEBUG - Secsh channel 62 opened.
+2026-11-24 14:07:09,857 - paramiko.transport - DEBUG - [chan 62] Sesch channel 62 request ok
+2026-11-24 14:07:09,857 - paramiko.transport - DEBUG - [chan 62] EOF sent (62)
+2026-11-24 14:07:09,911 - paramiko.transport - DEBUG - [chan 62] EOF received (62)
+2026-11-24 14:07:09,912 - paramiko.transport - DEBUG - [chan 63] Max packet in: 32768 bytes
+2026-11-24 14:07:09,917 - paramiko.transport - DEBUG - [chan 63] Max packet out: 32768 bytes
+2026-11-24 14:07:09,917 - paramiko.transport - DEBUG - Secsh channel 63 opened.
+2026-11-24 14:07:09,929 - paramiko.transport - DEBUG - [chan 63] Sesch channel 63 request ok
+2026-11-24 14:07:09,930 - paramiko.transport - DEBUG - [chan 63] EOF sent (63)
+2026-11-24 14:07:09,988 - paramiko.transport - DEBUG - [chan 63] EOF received (63)
+2026-11-24 14:07:09,989 - paramiko.transport - DEBUG - [chan 64] Max packet in: 32768 bytes
+2026-11-24 14:07:10,008 - paramiko.transport - DEBUG - [chan 64] Max packet out: 32768 bytes
+2026-11-24 14:07:10,008 - paramiko.transport - DEBUG - Secsh channel 64 opened.
+2026-11-24 14:07:10,027 - paramiko.transport - DEBUG - [chan 64] Sesch channel 64 request ok
+2026-11-24 14:07:10,028 - paramiko.transport - DEBUG - [chan 64] EOF sent (64)
+2026-11-24 14:07:10,094 - paramiko.transport - DEBUG - [chan 64] EOF received (64)
+2026-11-24 14:07:10,095 - paramiko.transport - DEBUG - [chan 65] Max packet in: 32768 bytes
+2026-11-24 14:07:10,109 - paramiko.transport - DEBUG - [chan 65] Max packet out: 32768 bytes
+2026-11-24 14:07:10,109 - paramiko.transport - DEBUG - Secsh channel 65 opened.
+2026-11-24 14:07:10,168 - paramiko.transport - DEBUG - [chan 65] Sesch channel 65 request ok
+2026-11-24 14:07:10,169 - paramiko.transport - DEBUG - [chan 65] EOF sent (65)
+2026-11-24 14:07:10,288 - paramiko.transport - DEBUG - [chan 65] EOF received (65)
+2026-11-24 14:07:10,289 - paramiko.transport - DEBUG - [chan 66] Max packet in: 32768 bytes
+2026-11-24 14:07:10,300 - paramiko.transport - DEBUG - [chan 66] Max packet out: 32768 bytes
+2026-11-24 14:07:10,300 - paramiko.transport - DEBUG - Secsh channel 66 opened.
+2026-11-24 14:07:10,311 - paramiko.transport - DEBUG - [chan 66] Sesch channel 66 request ok
+2026-11-24 14:07:10,311 - paramiko.transport - DEBUG - [chan 66] EOF sent (66)
+2026-11-24 14:07:10,386 - paramiko.transport - DEBUG - [chan 66] EOF received (66)
+2026-11-24 14:07:10,387 - paramiko.transport - DEBUG - [chan 67] Max packet in: 32768 bytes
+2026-11-24 14:07:10,397 - paramiko.transport - DEBUG - [chan 67] Max packet out: 32768 bytes
+2026-11-24 14:07:10,398 - paramiko.transport - DEBUG - Secsh channel 67 opened.
+2026-11-24 14:07:10,408 - paramiko.transport - DEBUG - [chan 67] Sesch channel 67 request ok
+2026-11-24 14:07:10,409 - paramiko.transport - DEBUG - [chan 67] EOF sent (67)
+2026-11-24 14:07:10,472 - paramiko.transport - DEBUG - [chan 67] EOF received (67)
+2026-11-24 14:07:10,473 - paramiko.transport - DEBUG - [chan 68] Max packet in: 32768 bytes
+2026-11-24 14:07:10,485 - paramiko.transport - DEBUG - [chan 68] Max packet out: 32768 bytes
+2026-11-24 14:07:10,486 - paramiko.transport - DEBUG - Secsh channel 68 opened.
+2026-11-24 14:07:10,497 - paramiko.transport - DEBUG - [chan 68] Sesch channel 68 request ok
+2026-11-24 14:07:10,498 - paramiko.transport - DEBUG - [chan 68] EOF sent (68)
+2026-11-24 14:07:10,555 - paramiko.transport - DEBUG - [chan 68] EOF received (68)
+2026-11-24 14:07:10,556 - paramiko.transport - DEBUG - [chan 69] Max packet in: 32768 bytes
+2026-11-24 14:07:10,611 - paramiko.transport - DEBUG - [chan 69] Max packet out: 32768 bytes
+2026-11-24 14:07:10,612 - paramiko.transport - DEBUG - Secsh channel 69 opened.
+2026-11-24 14:07:10,622 - paramiko.transport - DEBUG - [chan 69] Sesch channel 69 request ok
+2026-11-24 14:07:10,622 - paramiko.transport - DEBUG - [chan 69] EOF sent (69)
+2026-11-24 14:07:10,675 - paramiko.transport - DEBUG - [chan 69] EOF received (69)
+2026-11-24 14:07:10,676 - paramiko.transport - DEBUG - [chan 70] Max packet in: 32768 bytes
+2026-11-24 14:07:10,689 - paramiko.transport - DEBUG - [chan 70] Max packet out: 32768 bytes
+2026-11-24 14:07:10,690 - paramiko.transport - DEBUG - Secsh channel 70 opened.
+2026-11-24 14:07:10,711 - paramiko.transport - DEBUG - [chan 70] Sesch channel 70 request ok
+2026-11-24 14:07:10,712 - paramiko.transport - DEBUG - [chan 70] EOF sent (70)
+2026-11-24 14:07:10,792 - paramiko.transport - DEBUG - [chan 70] EOF received (70)
+2026-11-24 14:07:10,792 - paramiko.transport - DEBUG - [chan 71] Max packet in: 32768 bytes
+2026-11-24 14:07:10,796 - paramiko.transport - DEBUG - [chan 71] Max packet out: 32768 bytes
+2026-11-24 14:07:10,797 - paramiko.transport - DEBUG - Secsh channel 71 opened.
+2026-11-24 14:07:10,818 - paramiko.transport - DEBUG - [chan 71] Sesch channel 71 request ok
+2026-11-24 14:07:10,819 - paramiko.transport - DEBUG - [chan 71] EOF sent (71)
+2026-11-24 14:07:10,917 - paramiko.transport - DEBUG - [chan 71] EOF received (71)
+2026-11-24 14:07:10,919 - paramiko.transport - DEBUG - [chan 72] Max packet in: 32768 bytes
+2026-11-24 14:07:10,935 - paramiko.transport - DEBUG - [chan 72] Max packet out: 32768 bytes
+2026-11-24 14:07:10,935 - paramiko.transport - DEBUG - Secsh channel 72 opened.
+2026-11-24 14:07:10,945 - paramiko.transport - DEBUG - [chan 72] Sesch channel 72 request ok
+2026-11-24 14:07:10,946 - paramiko.transport - DEBUG - [chan 72] EOF sent (72)
+2026-11-24 14:07:11,048 - paramiko.transport - DEBUG - [chan 72] EOF received (72)
+2026-11-24 14:07:11,049 - paramiko.transport - DEBUG - [chan 73] Max packet in: 32768 bytes
+2026-11-24 14:07:11,057 - paramiko.transport - DEBUG - [chan 73] Max packet out: 32768 bytes
+2026-11-24 14:07:11,057 - paramiko.transport - DEBUG - Secsh channel 73 opened.
+2026-11-24 14:07:11,115 - paramiko.transport - DEBUG - [chan 73] Sesch channel 73 request ok
+2026-11-24 14:07:11,116 - paramiko.transport - DEBUG - [chan 73] EOF sent (73)
+2026-11-24 14:07:11,183 - paramiko.transport - DEBUG - [chan 73] EOF received (73)
+2026-11-24 14:07:11,184 - paramiko.transport - DEBUG - [chan 74] Max packet in: 32768 bytes
+2026-11-24 14:07:11,202 - paramiko.transport - DEBUG - [chan 74] Max packet out: 32768 bytes
+2026-11-24 14:07:11,202 - paramiko.transport - DEBUG - Secsh channel 74 opened.
+2026-11-24 14:07:11,213 - paramiko.transport - DEBUG - [chan 74] Sesch channel 74 request ok
+2026-11-24 14:07:11,214 - paramiko.transport - DEBUG - [chan 74] EOF sent (74)
+2026-11-24 14:07:11,308 - paramiko.transport - DEBUG - [chan 74] EOF received (74)
+2026-11-24 14:07:11,308 - paramiko.transport - DEBUG - [chan 75] Max packet in: 32768 bytes
+2026-11-24 14:07:11,314 - paramiko.transport - DEBUG - [chan 75] Max packet out: 32768 bytes
+2026-11-24 14:07:11,314 - paramiko.transport - DEBUG - Secsh channel 75 opened.
+2026-11-24 14:07:11,329 - paramiko.transport - DEBUG - [chan 75] Sesch channel 75 request ok
+2026-11-24 14:07:11,329 - paramiko.transport - DEBUG - [chan 75] EOF sent (75)
+2026-11-24 14:07:11,407 - paramiko.transport - DEBUG - [chan 75] EOF received (75)
+2026-11-24 14:07:11,407 - paramiko.transport - DEBUG - [chan 76] Max packet in: 32768 bytes
+2026-11-24 14:07:11,423 - paramiko.transport - DEBUG - [chan 76] Max packet out: 32768 bytes
+2026-11-24 14:07:11,423 - paramiko.transport - DEBUG - Secsh channel 76 opened.
+2026-11-24 14:07:11,433 - paramiko.transport - DEBUG - [chan 76] Sesch channel 76 request ok
+2026-11-24 14:07:11,433 - paramiko.transport - DEBUG - [chan 76] EOF sent (76)
+2026-11-24 14:07:11,483 - paramiko.transport - DEBUG - [chan 76] EOF received (76)
+2026-11-24 14:07:11,483 - paramiko.transport - DEBUG - [chan 77] Max packet in: 32768 bytes
+2026-11-24 14:07:11,489 - paramiko.transport - DEBUG - [chan 77] Max packet out: 32768 bytes
+2026-11-24 14:07:11,489 - paramiko.transport - DEBUG - Secsh channel 77 opened.
+2026-11-24 14:07:11,501 - paramiko.transport - DEBUG - [chan 77] Sesch channel 77 request ok
+2026-11-24 14:07:11,501 - paramiko.transport - DEBUG - [chan 77] EOF sent (77)
+2026-11-24 14:07:11,551 - paramiko.transport - DEBUG - [chan 77] EOF received (77)
+2026-11-24 14:07:11,551 - paramiko.transport - DEBUG - [chan 78] Max packet in: 32768 bytes
+2026-11-24 14:07:11,557 - paramiko.transport - DEBUG - [chan 78] Max packet out: 32768 bytes
+2026-11-24 14:07:11,557 - paramiko.transport - DEBUG - Secsh channel 78 opened.
+2026-11-24 14:07:11,568 - paramiko.transport - DEBUG - [chan 78] Sesch channel 78 request ok
+2026-11-24 14:07:11,568 - paramiko.transport - DEBUG - [chan 78] EOF sent (78)
+2026-11-24 14:07:11,676 - paramiko.transport - DEBUG - [chan 78] EOF received (78)
+2026-11-24 14:07:11,677 - paramiko.transport - DEBUG - [chan 79] Max packet in: 32768 bytes
+2026-11-24 14:07:11,691 - paramiko.transport - DEBUG - [chan 79] Max packet out: 32768 bytes
+2026-11-24 14:07:11,692 - paramiko.transport - DEBUG - Secsh channel 79 opened.
+2026-11-24 14:07:11,717 - paramiko.transport - DEBUG - [chan 79] Sesch channel 79 request ok
+2026-11-24 14:07:11,717 - paramiko.transport - DEBUG - [chan 79] EOF sent (79)
+2026-11-24 14:07:11,800 - paramiko.transport - DEBUG - [chan 79] EOF received (79)
+2026-11-24 14:07:11,800 - paramiko.transport - DEBUG - [chan 80] Max packet in: 32768 bytes
+2026-11-24 14:07:11,836 - paramiko.transport - DEBUG - [chan 80] Max packet out: 32768 bytes
+2026-11-24 14:07:11,836 - paramiko.transport - DEBUG - Secsh channel 80 opened.
+2026-11-24 14:07:11,847 - paramiko.transport - DEBUG - [chan 80] Sesch channel 80 request ok
+2026-11-24 14:07:11,847 - paramiko.transport - DEBUG - [chan 80] EOF sent (80)
+2026-11-24 14:07:11,946 - paramiko.transport - DEBUG - [chan 80] EOF received (80)
+2026-11-24 14:07:11,947 - paramiko.transport - DEBUG - [chan 81] Max packet in: 32768 bytes
+2026-11-24 14:07:11,954 - paramiko.transport - DEBUG - [chan 81] Max packet out: 32768 bytes
+2026-11-24 14:07:11,955 - paramiko.transport - DEBUG - Secsh channel 81 opened.
+2026-11-24 14:07:11,967 - paramiko.transport - DEBUG - [chan 81] Sesch channel 81 request ok
+2026-11-24 14:07:11,967 - paramiko.transport - DEBUG - [chan 81] EOF sent (81)
+2026-11-24 14:07:12,071 - paramiko.transport - DEBUG - [chan 81] EOF received (81)
+2026-11-24 14:07:12,073 - paramiko.transport - DEBUG - [chan 82] Max packet in: 32768 bytes
+2026-11-24 14:07:12,082 - paramiko.transport - DEBUG - [chan 82] Max packet out: 32768 bytes
+2026-11-24 14:07:12,083 - paramiko.transport - DEBUG - Secsh channel 82 opened.
+2026-11-24 14:07:12,094 - paramiko.transport - DEBUG - [chan 82] Sesch channel 82 request ok
+2026-11-24 14:07:12,094 - paramiko.transport - DEBUG - [chan 82] EOF sent (82)
+2026-11-24 14:07:12,195 - paramiko.transport - DEBUG - [chan 82] EOF received (82)
+2026-11-24 14:07:12,196 - paramiko.transport - DEBUG - [chan 83] Max packet in: 32768 bytes
+2026-11-24 14:07:12,205 - paramiko.transport - DEBUG - [chan 83] Max packet out: 32768 bytes
+2026-11-24 14:07:12,205 - paramiko.transport - DEBUG - Secsh channel 83 opened.
+2026-11-24 14:07:12,219 - paramiko.transport - DEBUG - [chan 83] Sesch channel 83 request ok
+2026-11-24 14:07:12,219 - paramiko.transport - DEBUG - [chan 83] EOF sent (83)
+2026-11-24 14:07:12,273 - paramiko.transport - DEBUG - [chan 83] EOF received (83)
+2026-11-24 14:07:12,273 - paramiko.transport - DEBUG - [chan 84] Max packet in: 32768 bytes
+2026-11-24 14:07:12,286 - paramiko.transport - DEBUG - [chan 84] Max packet out: 32768 bytes
+2026-11-24 14:07:12,286 - paramiko.transport - DEBUG - Secsh channel 84 opened.
+2026-11-24 14:07:12,297 - paramiko.transport - DEBUG - [chan 84] Sesch channel 84 request ok
+2026-11-24 14:07:12,298 - paramiko.transport - DEBUG - [chan 84] EOF sent (84)
+2026-11-24 14:07:12,356 - paramiko.transport - DEBUG - [chan 84] EOF received (84)
+2026-11-24 14:07:12,357 - paramiko.transport - DEBUG - [chan 85] Max packet in: 32768 bytes
+2026-11-24 14:07:12,363 - paramiko.transport - DEBUG - [chan 85] Max packet out: 32768 bytes
+2026-11-24 14:07:12,363 - paramiko.transport - DEBUG - Secsh channel 85 opened.
+2026-11-24 14:07:12,377 - paramiko.transport - DEBUG - [chan 85] Sesch channel 85 request ok
+2026-11-24 14:07:12,377 - paramiko.transport - DEBUG - [chan 85] EOF sent (85)
+2026-11-24 14:07:12,466 - paramiko.transport - DEBUG - [chan 85] EOF received (85)
+2026-11-24 14:07:12,468 - paramiko.transport - DEBUG - [chan 86] Max packet in: 32768 bytes
+2026-11-24 14:07:12,481 - paramiko.transport - DEBUG - [chan 86] Max packet out: 32768 bytes
+2026-11-24 14:07:12,484 - paramiko.transport - DEBUG - Secsh channel 86 opened.
+2026-11-24 14:07:12,496 - paramiko.transport - DEBUG - [chan 86] Sesch channel 86 request ok
+2026-11-24 14:07:12,496 - paramiko.transport - DEBUG - [chan 86] EOF sent (86)
+2026-11-24 14:07:12,561 - paramiko.transport - DEBUG - [chan 86] EOF received (86)
+2026-11-24 14:07:12,562 - paramiko.transport - DEBUG - [chan 87] Max packet in: 32768 bytes
+2026-11-24 14:07:12,584 - paramiko.transport - DEBUG - [chan 87] Max packet out: 32768 bytes
+2026-11-24 14:07:12,585 - paramiko.transport - DEBUG - Secsh channel 87 opened.
+2026-11-24 14:07:12,594 - paramiko.transport - DEBUG - [chan 87] Sesch channel 87 request ok
+2026-11-24 14:07:12,595 - paramiko.transport - DEBUG - [chan 87] EOF sent (87)
+2026-11-24 14:07:12,663 - paramiko.transport - DEBUG - [chan 87] EOF received (87)
+2026-11-24 14:07:12,664 - paramiko.transport - DEBUG - [chan 88] Max packet in: 32768 bytes
+2026-11-24 14:07:12,669 - paramiko.transport - DEBUG - [chan 88] Max packet out: 32768 bytes
+2026-11-24 14:07:12,670 - paramiko.transport - DEBUG - Secsh channel 88 opened.
+2026-11-24 14:07:12,685 - paramiko.transport - DEBUG - [chan 88] Sesch channel 88 request ok
+2026-11-24 14:07:12,690 - paramiko.transport - DEBUG - [chan 88] EOF sent (88)
+2026-11-24 14:07:12,753 - paramiko.transport - DEBUG - [chan 88] EOF received (88)
+2026-11-24 14:07:12,754 - paramiko.transport - DEBUG - [chan 89] Max packet in: 32768 bytes
+2026-11-24 14:07:12,765 - paramiko.transport - DEBUG - [chan 89] Max packet out: 32768 bytes
+2026-11-24 14:07:12,766 - paramiko.transport - DEBUG - Secsh channel 89 opened.
+2026-11-24 14:07:12,777 - paramiko.transport - DEBUG - [chan 89] Sesch channel 89 request ok
+2026-11-24 14:07:12,778 - paramiko.transport - DEBUG - [chan 89] EOF sent (89)
+2026-11-24 14:07:12,836 - paramiko.transport - DEBUG - [chan 89] EOF received (89)
+2026-11-24 14:07:12,837 - paramiko.transport - DEBUG - [chan 90] Max packet in: 32768 bytes
+2026-11-24 14:07:12,845 - paramiko.transport - DEBUG - [chan 90] Max packet out: 32768 bytes
+2026-11-24 14:07:12,845 - paramiko.transport - DEBUG - Secsh channel 90 opened.
+2026-11-24 14:07:12,904 - paramiko.transport - DEBUG - [chan 90] Sesch channel 90 request ok
+2026-11-24 14:07:12,905 - paramiko.transport - DEBUG - [chan 90] EOF sent (90)
+2026-11-24 14:07:12,977 - paramiko.transport - DEBUG - [chan 90] EOF received (90)
+2026-11-24 14:07:12,978 - paramiko.transport - DEBUG - [chan 91] Max packet in: 32768 bytes
+2026-11-24 14:07:12,984 - paramiko.transport - DEBUG - [chan 91] Max packet out: 32768 bytes
+2026-11-24 14:07:12,984 - paramiko.transport - DEBUG - Secsh channel 91 opened.
+2026-11-24 14:07:13,000 - paramiko.transport - DEBUG - [chan 91] Sesch channel 91 request ok
+2026-11-24 14:07:13,000 - paramiko.transport - DEBUG - [chan 91] EOF sent (91)
+2026-11-24 14:07:13,055 - paramiko.transport - DEBUG - [chan 91] EOF received (91)
+2026-11-24 14:07:13,056 - paramiko.transport - DEBUG - [chan 92] Max packet in: 32768 bytes
+2026-11-24 14:07:13,114 - paramiko.transport - DEBUG - [chan 92] Max packet out: 32768 bytes
+2026-11-24 14:07:13,114 - paramiko.transport - DEBUG - Secsh channel 92 opened.
+2026-11-24 14:07:13,140 - paramiko.transport - DEBUG - [chan 92] Sesch channel 92 request ok
+2026-11-24 14:07:13,140 - paramiko.transport - DEBUG - [chan 92] EOF sent (92)
+2026-11-24 14:07:13,205 - paramiko.transport - DEBUG - [chan 92] EOF received (92)
+2026-11-24 14:07:13,206 - paramiko.transport - DEBUG - [chan 93] Max packet in: 32768 bytes
+2026-11-24 14:07:13,213 - paramiko.transport - DEBUG - [chan 93] Max packet out: 32768 bytes
+2026-11-24 14:07:13,213 - paramiko.transport - DEBUG - Secsh channel 93 opened.
+2026-11-24 14:07:13,226 - paramiko.transport - DEBUG - [chan 93] Sesch channel 93 request ok
+2026-11-24 14:07:13,227 - paramiko.transport - DEBUG - [chan 93] EOF sent (93)
+2026-11-24 14:07:13,324 - paramiko.transport - DEBUG - [chan 93] EOF received (93)
+2026-11-24 14:07:13,325 - paramiko.transport - DEBUG - [chan 94] Max packet in: 32768 bytes
+2026-11-24 14:07:13,335 - paramiko.transport - DEBUG - [chan 94] Max packet out: 32768 bytes
+2026-11-24 14:07:13,336 - paramiko.transport - DEBUG - Secsh channel 94 opened.
+2026-11-24 14:07:13,346 - paramiko.transport - DEBUG - [chan 94] Sesch channel 94 request ok
+2026-11-24 14:07:13,346 - paramiko.transport - DEBUG - [chan 94] EOF sent (94)
+2026-11-24 14:07:13,461 - paramiko.transport - DEBUG - [chan 94] EOF received (94)
+2026-11-24 14:07:13,462 - paramiko.transport - DEBUG - [chan 95] Max packet in: 32768 bytes
+2026-11-24 14:07:13,469 - paramiko.transport - DEBUG - [chan 95] Max packet out: 32768 bytes
+2026-11-24 14:07:13,469 - paramiko.transport - DEBUG - Secsh channel 95 opened.
+2026-11-24 14:07:13,491 - paramiko.transport - DEBUG - [chan 95] Sesch channel 95 request ok
+2026-11-24 14:07:13,491 - paramiko.transport - DEBUG - [chan 95] EOF sent (95)
+2026-11-24 14:07:13,549 - paramiko.transport - DEBUG - [chan 95] EOF received (95)
+2026-11-24 14:07:13,550 - paramiko.transport - DEBUG - [chan 96] Max packet in: 32768 bytes
+2026-11-24 14:07:13,558 - paramiko.transport - DEBUG - [chan 96] Max packet out: 32768 bytes
+2026-11-24 14:07:13,558 - paramiko.transport - DEBUG - Secsh channel 96 opened.
+2026-11-24 14:07:13,626 - paramiko.transport - DEBUG - [chan 96] Sesch channel 96 request ok
+2026-11-24 14:07:13,627 - paramiko.transport - DEBUG - [chan 96] EOF sent (96)
+2026-11-24 14:07:13,684 - paramiko.transport - DEBUG - [chan 96] EOF received (96)
+2026-11-24 14:07:13,685 - paramiko.transport - DEBUG - [chan 97] Max packet in: 32768 bytes
+2026-11-24 14:07:13,917 - paramiko.transport - DEBUG - [chan 97] Max packet out: 32768 bytes
+2026-11-24 14:07:13,918 - paramiko.transport - DEBUG - Secsh channel 97 opened.
+2026-11-24 14:07:13,930 - paramiko.transport - DEBUG - [chan 97] Sesch channel 97 request ok
+2026-11-24 14:07:13,930 - paramiko.transport - DEBUG - [chan 97] EOF sent (97)
+2026-11-24 14:07:13,986 - paramiko.transport - DEBUG - [chan 97] EOF received (97)
+2026-11-24 14:07:13,987 - paramiko.transport - DEBUG - [chan 98] Max packet in: 32768 bytes
+2026-11-24 14:07:13,993 - paramiko.transport - DEBUG - [chan 98] Max packet out: 32768 bytes
+2026-11-24 14:07:13,993 - paramiko.transport - DEBUG - Secsh channel 98 opened.
+2026-11-24 14:07:14,006 - paramiko.transport - DEBUG - [chan 98] Sesch channel 98 request ok
+2026-11-24 14:07:14,006 - paramiko.transport - DEBUG - [chan 98] EOF sent (98)
+2026-11-24 14:07:14,061 - paramiko.transport - DEBUG - [chan 98] EOF received (98)
+2026-11-24 14:07:14,062 - paramiko.transport - DEBUG - [chan 99] Max packet in: 32768 bytes
+2026-11-24 14:07:14,073 - paramiko.transport - DEBUG - [chan 99] Max packet out: 32768 bytes
+2026-11-24 14:07:14,073 - paramiko.transport - DEBUG - Secsh channel 99 opened.
+2026-11-24 14:07:14,085 - paramiko.transport - DEBUG - [chan 99] Sesch channel 99 request ok
+2026-11-24 14:07:14,085 - paramiko.transport - DEBUG - [chan 99] EOF sent (99)
+2026-11-24 14:07:14,199 - paramiko.transport - DEBUG - [chan 99] EOF received (99)
+2026-11-24 14:07:14,199 - root - INFO - AMSAT time:    2026-11-24T14:07:02.977
+2026-11-24 14:07:14,205 - root - INFO - Computer time: 2026-11-24T14:07:02.820
+2026-11-24 14:07:14,208 - root - INFO - Clock offset (AMSAT - computer): +0.157 s +/- 0.033 s (best of 100 samples)
+2026-11-24 14:07:14,212 - paramiko.transport - DEBUG - [chan 100] Max packet in: 32768 bytes
+2026-11-24 14:07:14,217 - paramiko.transport - DEBUG - [chan 100] Max packet out: 32768 bytes
+2026-11-24 14:07:14,217 - paramiko.transport - DEBUG - Secsh channel 100 opened.
+2026-11-24 14:07:14,231 - paramiko.transport - DEBUG - [chan 100] Sesch channel 100 request ok
+2026-11-24 14:07:17,064 - paramiko.transport - DEBUG - [chan 100] EOF received (100)
+2026-11-24 14:07:17,064 - paramiko.transport - DEBUG - [chan 100] EOF sent (100)
+2026-11-24 14:07:17,065 - root - INFO - /home/pi/CubeSatSim/telem: runs for 2.374 s on the AMSAT, 2.853 s round trip -> 0.479 s delay
+2026-11-24 14:07:17,069 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-24 14:07:36,203 - paramiko.transport - DEBUG - starting thread (client mode): 0x99b0ecf0
+2026-11-24 14:07:36,204 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_5.1.0
+2026-11-24 14:07:36,415 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-24 14:07:36,415 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-24 14:07:36,435 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-24 14:07:36,436 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - kex follows: False
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-24 14:07:36,437 - paramiko.transport - DEBUG - Compression: none
+2026-11-24 14:07:36,438 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-24 14:07:36,531 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-24 14:07:36,532 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-24 14:07:36,533 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-24 14:07:36,543 - paramiko.transport - DEBUG - userauth is OK
+2026-11-24 14:07:41,301 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-24 14:07:41,306 - root - INFO - Connected to 10.199.170.48
+2026-11-24 14:07:41,309 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-24 14:07:43,493 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-24 14:07:43,494 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-24 14:07:43,548 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-24 14:07:43,548 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-24 14:07:43,561 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-24 14:07:43,562 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-24 14:07:43,617 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-24 14:07:43,619 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-24 14:07:43,627 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-24 14:07:43,627 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-24 14:07:43,637 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-24 14:07:43,637 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-24 14:07:43,691 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-24 14:07:43,691 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-24 14:07:43,697 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-24 14:07:43,697 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-24 14:07:43,707 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-24 14:07:43,708 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-24 14:07:43,795 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-24 14:07:43,796 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-24 14:07:43,806 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-24 14:07:43,806 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-24 14:07:43,820 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-24 14:07:43,820 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-24 14:07:43,884 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-24 14:07:43,885 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-24 14:07:43,900 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-24 14:07:43,900 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-24 14:07:43,965 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-24 14:07:43,966 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-24 14:07:44,027 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-24 14:07:44,027 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-24 14:07:44,033 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-24 14:07:44,037 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-24 14:07:44,046 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-24 14:07:44,046 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-24 14:07:44,111 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-24 14:07:44,111 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-24 14:07:44,122 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-24 14:07:44,122 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-24 14:07:44,136 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-24 14:07:44,136 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-24 14:07:44,197 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-24 14:07:44,198 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-24 14:07:44,254 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-24 14:07:44,254 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-24 14:07:44,264 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-24 14:07:44,264 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-24 14:07:44,319 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-24 14:07:44,320 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-24 14:07:44,333 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-24 14:07:44,333 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-24 14:07:44,345 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-24 14:07:44,346 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-24 14:07:44,394 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-24 14:07:44,396 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-24 14:07:44,456 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-24 14:07:44,456 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-24 14:07:44,467 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-24 14:07:44,467 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-24 14:07:44,528 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-24 14:07:44,529 - root - INFO - AMSAT time:    2026-11-24T14:07:43.812
+2026-11-24 14:07:44,532 - root - INFO - Computer time: 2026-11-24T14:07:43.655
+2026-11-24 14:07:44,534 - root - INFO - Clock offset (AMSAT - computer): +0.157 s +/- 0.036 s (best of 10 samples)
+2026-11-24 14:07:44,537 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-24 14:07:44,542 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-24 14:07:44,542 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-24 14:07:44,553 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-24 14:07:47,321 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-24 14:07:47,321 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-24 14:07:47,322 - root - INFO - /home/pi/CubeSatSim/telem: runs for 2.472 s on the AMSAT, 2.786 s round trip -> 0.314 s delay
+2026-11-24 14:07:47,326 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-24 14:07:55,326 - paramiko.transport - DEBUG - starting thread (client mode): 0x99b0ef90
+2026-11-24 14:07:55,326 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_5.1.0
+2026-11-24 14:07:55,536 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-24 14:07:55,536 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-24 14:07:55,559 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-24 14:07:55,559 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-24 14:07:55,559 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - kex follows: False
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - Compression: none
+2026-11-24 14:07:55,560 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-24 14:07:55,687 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-24 14:07:55,688 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-24 14:07:55,688 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-24 14:07:55,701 - paramiko.transport - DEBUG - userauth is OK
+2026-11-24 14:08:00,458 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-24 14:08:00,461 - root - INFO - Connected to 10.199.170.48
+2026-11-24 14:08:00,463 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-24 14:08:02,489 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-24 14:08:02,489 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-24 14:08:02,552 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-24 14:08:02,553 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-24 14:08:02,566 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-24 14:08:02,567 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-24 14:08:02,616 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-24 14:08:02,617 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-24 14:08:02,676 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-24 14:08:02,676 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-24 14:08:02,686 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-24 14:08:02,687 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-24 14:08:02,745 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-24 14:08:02,746 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-24 14:08:02,750 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-24 14:08:02,751 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-24 14:08:02,810 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-24 14:08:02,811 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-24 14:08:02,895 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-24 14:08:02,897 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-24 14:08:02,904 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-24 14:08:02,904 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-24 14:08:02,915 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-24 14:08:02,916 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-24 14:08:02,981 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-24 14:08:02,982 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-24 14:08:02,991 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-24 14:08:02,992 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-24 14:08:03,003 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-24 14:08:03,003 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-24 14:08:03,080 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-24 14:08:03,080 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-24 14:08:03,086 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-24 14:08:03,086 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-24 14:08:03,149 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-24 14:08:03,150 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-24 14:08:03,207 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-24 14:08:03,207 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-24 14:08:03,214 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-24 14:08:03,215 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-24 14:08:03,242 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-24 14:08:03,243 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-24 14:08:03,305 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-24 14:08:03,306 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-24 14:08:03,311 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-24 14:08:03,312 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-24 14:08:03,376 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-24 14:08:03,377 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-24 14:08:03,462 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-24 14:08:03,463 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-24 14:08:03,468 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-24 14:08:03,468 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-24 14:08:03,483 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-24 14:08:03,483 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-24 14:08:03,612 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-24 14:08:03,614 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-24 14:08:03,636 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-24 14:08:03,636 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-24 14:08:03,654 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-24 14:08:03,654 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-24 14:08:03,760 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-24 14:08:03,761 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-24 14:08:03,770 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-24 14:08:03,770 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-24 14:08:03,781 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-24 14:08:03,781 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-24 14:08:03,845 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-24 14:08:03,846 - paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+2026-11-24 14:08:03,859 - paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+2026-11-24 14:08:03,860 - paramiko.transport - DEBUG - Secsh channel 11 opened.
+2026-11-24 14:08:03,879 - paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+2026-11-24 14:08:03,880 - paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+2026-11-24 14:08:03,979 - paramiko.transport - DEBUG - [chan 11] EOF received (11)
+2026-11-24 14:08:03,979 - paramiko.transport - DEBUG - [chan 12] Max packet in: 32768 bytes
+2026-11-24 14:08:03,987 - paramiko.transport - DEBUG - [chan 12] Max packet out: 32768 bytes
+2026-11-24 14:08:03,987 - paramiko.transport - DEBUG - Secsh channel 12 opened.
+2026-11-24 14:08:04,001 - paramiko.transport - DEBUG - [chan 12] Sesch channel 12 request ok
+2026-11-24 14:08:04,001 - paramiko.transport - DEBUG - [chan 12] EOF sent (12)
+2026-11-24 14:08:04,104 - paramiko.transport - DEBUG - [chan 12] EOF received (12)
+2026-11-24 14:08:04,105 - paramiko.transport - DEBUG - [chan 13] Max packet in: 32768 bytes
+2026-11-24 14:08:04,111 - paramiko.transport - DEBUG - [chan 13] Max packet out: 32768 bytes
+2026-11-24 14:08:04,111 - paramiko.transport - DEBUG - Secsh channel 13 opened.
+2026-11-24 14:08:04,174 - paramiko.transport - DEBUG - [chan 13] Sesch channel 13 request ok
+2026-11-24 14:08:04,174 - paramiko.transport - DEBUG - [chan 13] EOF sent (13)
+2026-11-24 14:08:04,302 - paramiko.transport - DEBUG - [chan 13] EOF received (13)
+2026-11-24 14:08:04,303 - paramiko.transport - DEBUG - [chan 14] Max packet in: 32768 bytes
+2026-11-24 14:08:04,314 - paramiko.transport - DEBUG - [chan 14] Max packet out: 32768 bytes
+2026-11-24 14:08:04,314 - paramiko.transport - DEBUG - Secsh channel 14 opened.
+2026-11-24 14:08:04,324 - paramiko.transport - DEBUG - [chan 14] Sesch channel 14 request ok
+2026-11-24 14:08:04,325 - paramiko.transport - DEBUG - [chan 14] EOF sent (14)
+2026-11-24 14:08:04,400 - paramiko.transport - DEBUG - [chan 14] EOF received (14)
+2026-11-24 14:08:04,401 - paramiko.transport - DEBUG - [chan 15] Max packet in: 32768 bytes
+2026-11-24 14:08:04,406 - paramiko.transport - DEBUG - [chan 15] Max packet out: 32768 bytes
+2026-11-24 14:08:04,406 - paramiko.transport - DEBUG - Secsh channel 15 opened.
+2026-11-24 14:08:04,430 - paramiko.transport - DEBUG - [chan 15] Sesch channel 15 request ok
+2026-11-24 14:08:04,431 - paramiko.transport - DEBUG - [chan 15] EOF sent (15)
+2026-11-24 14:08:04,542 - paramiko.transport - DEBUG - [chan 15] EOF received (15)
+2026-11-24 14:08:04,543 - paramiko.transport - DEBUG - [chan 16] Max packet in: 32768 bytes
+2026-11-24 14:08:04,554 - paramiko.transport - DEBUG - [chan 16] Max packet out: 32768 bytes
+2026-11-24 14:08:04,555 - paramiko.transport - DEBUG - Secsh channel 16 opened.
+2026-11-24 14:08:04,565 - paramiko.transport - DEBUG - [chan 16] Sesch channel 16 request ok
+2026-11-24 14:08:04,565 - paramiko.transport - DEBUG - [chan 16] EOF sent (16)
+2026-11-24 14:08:04,651 - paramiko.transport - DEBUG - [chan 16] EOF received (16)
+2026-11-24 14:08:04,652 - paramiko.transport - DEBUG - [chan 17] Max packet in: 32768 bytes
+2026-11-24 14:08:04,663 - paramiko.transport - DEBUG - [chan 17] Max packet out: 32768 bytes
+2026-11-24 14:08:04,663 - paramiko.transport - DEBUG - Secsh channel 17 opened.
+2026-11-24 14:08:04,673 - paramiko.transport - DEBUG - [chan 17] Sesch channel 17 request ok
+2026-11-24 14:08:04,673 - paramiko.transport - DEBUG - [chan 17] EOF sent (17)
+2026-11-24 14:08:04,725 - paramiko.transport - DEBUG - [chan 17] EOF received (17)
+2026-11-24 14:08:04,726 - paramiko.transport - DEBUG - [chan 18] Max packet in: 32768 bytes
+2026-11-24 14:08:04,967 - paramiko.transport - DEBUG - [chan 18] Max packet out: 32768 bytes
+2026-11-24 14:08:04,967 - paramiko.transport - DEBUG - Secsh channel 18 opened.
+2026-11-24 14:08:04,988 - paramiko.transport - DEBUG - [chan 18] Sesch channel 18 request ok
+2026-11-24 14:08:04,989 - paramiko.transport - DEBUG - [chan 18] EOF sent (18)
+2026-11-24 14:08:05,080 - paramiko.transport - DEBUG - [chan 18] EOF received (18)
+2026-11-24 14:08:05,081 - paramiko.transport - DEBUG - [chan 19] Max packet in: 32768 bytes
+2026-11-24 14:08:05,090 - paramiko.transport - DEBUG - [chan 19] Max packet out: 32768 bytes
+2026-11-24 14:08:05,090 - paramiko.transport - DEBUG - Secsh channel 19 opened.
+2026-11-24 14:08:05,099 - paramiko.transport - DEBUG - [chan 19] Sesch channel 19 request ok
+2026-11-24 14:08:05,100 - paramiko.transport - DEBUG - [chan 19] EOF sent (19)
+2026-11-24 14:08:05,189 - paramiko.transport - DEBUG - [chan 19] EOF received (19)
+2026-11-24 14:08:05,190 - paramiko.transport - DEBUG - [chan 20] Max packet in: 32768 bytes
+2026-11-24 14:08:05,194 - paramiko.transport - DEBUG - [chan 20] Max packet out: 32768 bytes
+2026-11-24 14:08:05,194 - paramiko.transport - DEBUG - Secsh channel 20 opened.
+2026-11-24 14:08:05,210 - paramiko.transport - DEBUG - [chan 20] Sesch channel 20 request ok
+2026-11-24 14:08:05,210 - paramiko.transport - DEBUG - [chan 20] EOF sent (20)
+2026-11-24 14:08:05,271 - paramiko.transport - DEBUG - [chan 20] EOF received (20)
+2026-11-24 14:08:05,272 - paramiko.transport - DEBUG - [chan 21] Max packet in: 32768 bytes
+2026-11-24 14:08:05,281 - paramiko.transport - DEBUG - [chan 21] Max packet out: 32768 bytes
+2026-11-24 14:08:05,281 - paramiko.transport - DEBUG - Secsh channel 21 opened.
+2026-11-24 14:08:05,291 - paramiko.transport - DEBUG - [chan 21] Sesch channel 21 request ok
+2026-11-24 14:08:05,292 - paramiko.transport - DEBUG - [chan 21] EOF sent (21)
+2026-11-24 14:08:05,348 - paramiko.transport - DEBUG - [chan 21] EOF received (21)
+2026-11-24 14:08:05,348 - paramiko.transport - DEBUG - [chan 22] Max packet in: 32768 bytes
+2026-11-24 14:08:05,354 - paramiko.transport - DEBUG - [chan 22] Max packet out: 32768 bytes
+2026-11-24 14:08:05,354 - paramiko.transport - DEBUG - Secsh channel 22 opened.
+2026-11-24 14:08:05,418 - paramiko.transport - DEBUG - [chan 22] Sesch channel 22 request ok
+2026-11-24 14:08:05,418 - paramiko.transport - DEBUG - [chan 22] EOF sent (22)
+2026-11-24 14:08:05,475 - paramiko.transport - DEBUG - [chan 22] EOF received (22)
+2026-11-24 14:08:05,476 - paramiko.transport - DEBUG - [chan 23] Max packet in: 32768 bytes
+2026-11-24 14:08:05,484 - paramiko.transport - DEBUG - [chan 23] Max packet out: 32768 bytes
+2026-11-24 14:08:05,484 - paramiko.transport - DEBUG - Secsh channel 23 opened.
+2026-11-24 14:08:05,492 - paramiko.transport - DEBUG - [chan 23] Sesch channel 23 request ok
+2026-11-24 14:08:05,493 - paramiko.transport - DEBUG - [chan 23] EOF sent (23)
+2026-11-24 14:08:05,546 - paramiko.transport - DEBUG - [chan 23] EOF received (23)
+2026-11-24 14:08:05,546 - paramiko.transport - DEBUG - [chan 24] Max packet in: 32768 bytes
+2026-11-24 14:08:05,552 - paramiko.transport - DEBUG - [chan 24] Max packet out: 32768 bytes
+2026-11-24 14:08:05,553 - paramiko.transport - DEBUG - Secsh channel 24 opened.
+2026-11-24 14:08:05,563 - paramiko.transport - DEBUG - [chan 24] Sesch channel 24 request ok
+2026-11-24 14:08:05,563 - paramiko.transport - DEBUG - [chan 24] EOF sent (24)
+2026-11-24 14:08:05,612 - paramiko.transport - DEBUG - [chan 24] EOF received (24)
+2026-11-24 14:08:05,612 - paramiko.transport - DEBUG - [chan 25] Max packet in: 32768 bytes
+2026-11-24 14:08:05,617 - paramiko.transport - DEBUG - [chan 25] Max packet out: 32768 bytes
+2026-11-24 14:08:05,617 - paramiko.transport - DEBUG - Secsh channel 25 opened.
+2026-11-24 14:08:05,682 - paramiko.transport - DEBUG - [chan 25] Sesch channel 25 request ok
+2026-11-24 14:08:05,682 - paramiko.transport - DEBUG - [chan 25] EOF sent (25)
+2026-11-24 14:08:05,738 - paramiko.transport - DEBUG - [chan 25] EOF received (25)
+2026-11-24 14:08:05,738 - paramiko.transport - DEBUG - [chan 26] Max packet in: 32768 bytes
+2026-11-24 14:08:05,746 - paramiko.transport - DEBUG - [chan 26] Max packet out: 32768 bytes
+2026-11-24 14:08:05,746 - paramiko.transport - DEBUG - Secsh channel 26 opened.
+2026-11-24 14:08:05,755 - paramiko.transport - DEBUG - [chan 26] Sesch channel 26 request ok
+2026-11-24 14:08:05,755 - paramiko.transport - DEBUG - [chan 26] EOF sent (26)
+2026-11-24 14:08:05,812 - paramiko.transport - DEBUG - [chan 26] EOF received (26)
+2026-11-24 14:08:05,812 - paramiko.transport - DEBUG - [chan 27] Max packet in: 32768 bytes
+2026-11-24 14:08:05,817 - paramiko.transport - DEBUG - [chan 27] Max packet out: 32768 bytes
+2026-11-24 14:08:05,817 - paramiko.transport - DEBUG - Secsh channel 27 opened.
+2026-11-24 14:08:05,829 - paramiko.transport - DEBUG - [chan 27] Sesch channel 27 request ok
+2026-11-24 14:08:05,829 - paramiko.transport - DEBUG - [chan 27] EOF sent (27)
+2026-11-24 14:08:05,884 - paramiko.transport - DEBUG - [chan 27] EOF received (27)
+2026-11-24 14:08:05,884 - paramiko.transport - DEBUG - [chan 28] Max packet in: 32768 bytes
+2026-11-24 14:08:05,891 - paramiko.transport - DEBUG - [chan 28] Max packet out: 32768 bytes
+2026-11-24 14:08:05,891 - paramiko.transport - DEBUG - Secsh channel 28 opened.
+2026-11-24 14:08:05,901 - paramiko.transport - DEBUG - [chan 28] Sesch channel 28 request ok
+2026-11-24 14:08:05,901 - paramiko.transport - DEBUG - [chan 28] EOF sent (28)
+2026-11-24 14:08:05,951 - paramiko.transport - DEBUG - [chan 28] EOF received (28)
+2026-11-24 14:08:05,951 - paramiko.transport - DEBUG - [chan 29] Max packet in: 32768 bytes
+2026-11-24 14:08:05,957 - paramiko.transport - DEBUG - [chan 29] Max packet out: 32768 bytes
+2026-11-24 14:08:05,957 - paramiko.transport - DEBUG - Secsh channel 29 opened.
+2026-11-24 14:08:05,971 - paramiko.transport - DEBUG - [chan 29] Sesch channel 29 request ok
+2026-11-24 14:08:05,971 - paramiko.transport - DEBUG - [chan 29] EOF sent (29)
+2026-11-24 14:08:06,024 - paramiko.transport - DEBUG - [chan 29] EOF received (29)
+2026-11-24 14:08:06,025 - paramiko.transport - DEBUG - [chan 30] Max packet in: 32768 bytes
+2026-11-24 14:08:06,031 - paramiko.transport - DEBUG - [chan 30] Max packet out: 32768 bytes
+2026-11-24 14:08:06,031 - paramiko.transport - DEBUG - Secsh channel 30 opened.
+2026-11-24 14:08:06,041 - paramiko.transport - DEBUG - [chan 30] Sesch channel 30 request ok
+2026-11-24 14:08:06,041 - paramiko.transport - DEBUG - [chan 30] EOF sent (30)
+2026-11-24 14:08:06,099 - paramiko.transport - DEBUG - [chan 30] EOF received (30)
+2026-11-24 14:08:06,099 - paramiko.transport - DEBUG - [chan 31] Max packet in: 32768 bytes
+2026-11-24 14:08:06,104 - paramiko.transport - DEBUG - [chan 31] Max packet out: 32768 bytes
+2026-11-24 14:08:06,104 - paramiko.transport - DEBUG - Secsh channel 31 opened.
+2026-11-24 14:08:06,167 - paramiko.transport - DEBUG - [chan 31] Sesch channel 31 request ok
+2026-11-24 14:08:06,167 - paramiko.transport - DEBUG - [chan 31] EOF sent (31)
+2026-11-24 14:08:06,237 - paramiko.transport - DEBUG - [chan 31] EOF received (31)
+2026-11-24 14:08:06,238 - paramiko.transport - DEBUG - [chan 32] Max packet in: 32768 bytes
+2026-11-24 14:08:06,247 - paramiko.transport - DEBUG - [chan 32] Max packet out: 32768 bytes
+2026-11-24 14:08:06,247 - paramiko.transport - DEBUG - Secsh channel 32 opened.
+2026-11-24 14:08:06,258 - paramiko.transport - DEBUG - [chan 32] Sesch channel 32 request ok
+2026-11-24 14:08:06,259 - paramiko.transport - DEBUG - [chan 32] EOF sent (32)
+2026-11-24 14:08:06,333 - paramiko.transport - DEBUG - [chan 32] EOF received (32)
+2026-11-24 14:08:06,333 - paramiko.transport - DEBUG - [chan 33] Max packet in: 32768 bytes
+2026-11-24 14:08:06,343 - paramiko.transport - DEBUG - [chan 33] Max packet out: 32768 bytes
+2026-11-24 14:08:06,343 - paramiko.transport - DEBUG - Secsh channel 33 opened.
+2026-11-24 14:08:06,371 - paramiko.transport - DEBUG - [chan 33] Sesch channel 33 request ok
+2026-11-24 14:08:06,372 - paramiko.transport - DEBUG - [chan 33] EOF sent (33)
+2026-11-24 14:08:06,477 - paramiko.transport - DEBUG - [chan 33] EOF received (33)
+2026-11-24 14:08:06,477 - paramiko.transport - DEBUG - [chan 34] Max packet in: 32768 bytes
+2026-11-24 14:08:06,484 - paramiko.transport - DEBUG - [chan 34] Max packet out: 32768 bytes
+2026-11-24 14:08:06,484 - paramiko.transport - DEBUG - Secsh channel 34 opened.
+2026-11-24 14:08:06,495 - paramiko.transport - DEBUG - [chan 34] Sesch channel 34 request ok
+2026-11-24 14:08:06,495 - paramiko.transport - DEBUG - [chan 34] EOF sent (34)
+2026-11-24 14:08:06,596 - paramiko.transport - DEBUG - [chan 34] EOF received (34)
+2026-11-24 14:08:06,596 - paramiko.transport - DEBUG - [chan 35] Max packet in: 32768 bytes
+2026-11-24 14:08:06,607 - paramiko.transport - DEBUG - [chan 35] Max packet out: 32768 bytes
+2026-11-24 14:08:06,607 - paramiko.transport - DEBUG - Secsh channel 35 opened.
+2026-11-24 14:08:06,616 - paramiko.transport - DEBUG - [chan 35] Sesch channel 35 request ok
+2026-11-24 14:08:06,617 - paramiko.transport - DEBUG - [chan 35] EOF sent (35)
+2026-11-24 14:08:06,674 - paramiko.transport - DEBUG - [chan 35] EOF received (35)
+2026-11-24 14:08:06,674 - paramiko.transport - DEBUG - [chan 36] Max packet in: 32768 bytes
+2026-11-24 14:08:06,680 - paramiko.transport - DEBUG - [chan 36] Max packet out: 32768 bytes
+2026-11-24 14:08:06,680 - paramiko.transport - DEBUG - Secsh channel 36 opened.
+2026-11-24 14:08:06,739 - paramiko.transport - DEBUG - [chan 36] Sesch channel 36 request ok
+2026-11-24 14:08:06,739 - paramiko.transport - DEBUG - [chan 36] EOF sent (36)
+2026-11-24 14:08:06,791 - paramiko.transport - DEBUG - [chan 36] EOF received (36)
+2026-11-24 14:08:06,791 - paramiko.transport - DEBUG - [chan 37] Max packet in: 32768 bytes
+2026-11-24 14:08:06,801 - paramiko.transport - DEBUG - [chan 37] Max packet out: 32768 bytes
+2026-11-24 14:08:06,802 - paramiko.transport - DEBUG - Secsh channel 37 opened.
+2026-11-24 14:08:06,810 - paramiko.transport - DEBUG - [chan 37] Sesch channel 37 request ok
+2026-11-24 14:08:06,810 - paramiko.transport - DEBUG - [chan 37] EOF sent (37)
+2026-11-24 14:08:06,864 - paramiko.transport - DEBUG - [chan 37] EOF received (37)
+2026-11-24 14:08:06,864 - paramiko.transport - DEBUG - [chan 38] Max packet in: 32768 bytes
+2026-11-24 14:08:06,923 - paramiko.transport - DEBUG - [chan 38] Max packet out: 32768 bytes
+2026-11-24 14:08:06,924 - paramiko.transport - DEBUG - Secsh channel 38 opened.
+2026-11-24 14:08:06,933 - paramiko.transport - DEBUG - [chan 38] Sesch channel 38 request ok
+2026-11-24 14:08:06,933 - paramiko.transport - DEBUG - [chan 38] EOF sent (38)
+2026-11-24 14:08:06,993 - paramiko.transport - DEBUG - [chan 38] EOF received (38)
+2026-11-24 14:08:06,993 - paramiko.transport - DEBUG - [chan 39] Max packet in: 32768 bytes
+2026-11-24 14:08:06,999 - paramiko.transport - DEBUG - [chan 39] Max packet out: 32768 bytes
+2026-11-24 14:08:06,999 - paramiko.transport - DEBUG - Secsh channel 39 opened.
+2026-11-24 14:08:07,060 - paramiko.transport - DEBUG - [chan 39] Sesch channel 39 request ok
+2026-11-24 14:08:07,060 - paramiko.transport - DEBUG - [chan 39] EOF sent (39)
+2026-11-24 14:08:07,113 - paramiko.transport - DEBUG - [chan 39] EOF received (39)
+2026-11-24 14:08:07,114 - paramiko.transport - DEBUG - [chan 40] Max packet in: 32768 bytes
+2026-11-24 14:08:07,122 - paramiko.transport - DEBUG - [chan 40] Max packet out: 32768 bytes
+2026-11-24 14:08:07,122 - paramiko.transport - DEBUG - Secsh channel 40 opened.
+2026-11-24 14:08:07,138 - paramiko.transport - DEBUG - [chan 40] Sesch channel 40 request ok
+2026-11-24 14:08:07,138 - paramiko.transport - DEBUG - [chan 40] EOF sent (40)
+2026-11-24 14:08:07,234 - paramiko.transport - DEBUG - [chan 40] EOF received (40)
+2026-11-24 14:08:07,234 - paramiko.transport - DEBUG - [chan 41] Max packet in: 32768 bytes
+2026-11-24 14:08:07,240 - paramiko.transport - DEBUG - [chan 41] Max packet out: 32768 bytes
+2026-11-24 14:08:07,240 - paramiko.transport - DEBUG - Secsh channel 41 opened.
+2026-11-24 14:08:07,251 - paramiko.transport - DEBUG - [chan 41] Sesch channel 41 request ok
+2026-11-24 14:08:07,251 - paramiko.transport - DEBUG - [chan 41] EOF sent (41)
+2026-11-24 14:08:07,356 - paramiko.transport - DEBUG - [chan 41] EOF received (41)
+2026-11-24 14:08:07,356 - paramiko.transport - DEBUG - [chan 42] Max packet in: 32768 bytes
+2026-11-24 14:08:07,361 - paramiko.transport - DEBUG - [chan 42] Max packet out: 32768 bytes
+2026-11-24 14:08:07,361 - paramiko.transport - DEBUG - Secsh channel 42 opened.
+2026-11-24 14:08:07,379 - paramiko.transport - DEBUG - [chan 42] Sesch channel 42 request ok
+2026-11-24 14:08:07,380 - paramiko.transport - DEBUG - [chan 42] EOF sent (42)
+2026-11-24 14:08:07,496 - paramiko.transport - DEBUG - [chan 42] EOF received (42)
+2026-11-24 14:08:07,496 - paramiko.transport - DEBUG - [chan 43] Max packet in: 32768 bytes
+2026-11-24 14:08:07,502 - paramiko.transport - DEBUG - [chan 43] Max packet out: 32768 bytes
+2026-11-24 14:08:07,502 - paramiko.transport - DEBUG - Secsh channel 43 opened.
+2026-11-24 14:08:07,518 - paramiko.transport - DEBUG - [chan 43] Sesch channel 43 request ok
+2026-11-24 14:08:07,518 - paramiko.transport - DEBUG - [chan 43] EOF sent (43)
+2026-11-24 14:08:07,583 - paramiko.transport - DEBUG - [chan 43] EOF received (43)
+2026-11-24 14:08:07,584 - paramiko.transport - DEBUG - [chan 44] Max packet in: 32768 bytes
+2026-11-24 14:08:07,590 - paramiko.transport - DEBUG - [chan 44] Max packet out: 32768 bytes
+2026-11-24 14:08:07,590 - paramiko.transport - DEBUG - Secsh channel 44 opened.
+2026-11-24 14:08:07,600 - paramiko.transport - DEBUG - [chan 44] Sesch channel 44 request ok
+2026-11-24 14:08:07,600 - paramiko.transport - DEBUG - [chan 44] EOF sent (44)
+2026-11-24 14:08:07,704 - paramiko.transport - DEBUG - [chan 44] EOF received (44)
+2026-11-24 14:08:07,704 - paramiko.transport - DEBUG - [chan 45] Max packet in: 32768 bytes
+2026-11-24 14:08:07,711 - paramiko.transport - DEBUG - [chan 45] Max packet out: 32768 bytes
+2026-11-24 14:08:07,711 - paramiko.transport - DEBUG - Secsh channel 45 opened.
+2026-11-24 14:08:07,722 - paramiko.transport - DEBUG - [chan 45] Sesch channel 45 request ok
+2026-11-24 14:08:07,722 - paramiko.transport - DEBUG - [chan 45] EOF sent (45)
+2026-11-24 14:08:07,820 - paramiko.transport - DEBUG - [chan 45] EOF received (45)
+2026-11-24 14:08:07,820 - paramiko.transport - DEBUG - [chan 46] Max packet in: 32768 bytes
+2026-11-24 14:08:07,843 - paramiko.transport - DEBUG - [chan 46] Max packet out: 32768 bytes
+2026-11-24 14:08:07,844 - paramiko.transport - DEBUG - Secsh channel 46 opened.
+2026-11-24 14:08:07,857 - paramiko.transport - DEBUG - [chan 46] Sesch channel 46 request ok
+2026-11-24 14:08:07,857 - paramiko.transport - DEBUG - [chan 46] EOF sent (46)
+2026-11-24 14:08:07,906 - paramiko.transport - DEBUG - [chan 46] EOF received (46)
+2026-11-24 14:08:07,907 - paramiko.transport - DEBUG - [chan 47] Max packet in: 32768 bytes
+2026-11-24 14:08:07,911 - paramiko.transport - DEBUG - [chan 47] Max packet out: 32768 bytes
+2026-11-24 14:08:07,911 - paramiko.transport - DEBUG - Secsh channel 47 opened.
+2026-11-24 14:08:07,978 - paramiko.transport - DEBUG - [chan 47] Sesch channel 47 request ok
+2026-11-24 14:08:07,978 - paramiko.transport - DEBUG - [chan 47] EOF sent (47)
+2026-11-24 14:08:08,072 - paramiko.transport - DEBUG - [chan 47] EOF received (47)
+2026-11-24 14:08:08,072 - paramiko.transport - DEBUG - [chan 48] Max packet in: 32768 bytes
+2026-11-24 14:08:08,078 - paramiko.transport - DEBUG - [chan 48] Max packet out: 32768 bytes
+2026-11-24 14:08:08,078 - paramiko.transport - DEBUG - Secsh channel 48 opened.
+2026-11-24 14:08:08,093 - paramiko.transport - DEBUG - [chan 48] Sesch channel 48 request ok
+2026-11-24 14:08:08,093 - paramiko.transport - DEBUG - [chan 48] EOF sent (48)
+2026-11-24 14:08:08,199 - paramiko.transport - DEBUG - [chan 48] EOF received (48)
+2026-11-24 14:08:08,199 - paramiko.transport - DEBUG - [chan 49] Max packet in: 32768 bytes
+2026-11-24 14:08:08,211 - paramiko.transport - DEBUG - [chan 49] Max packet out: 32768 bytes
+2026-11-24 14:08:08,211 - paramiko.transport - DEBUG - Secsh channel 49 opened.
+2026-11-24 14:08:08,222 - paramiko.transport - DEBUG - [chan 49] Sesch channel 49 request ok
+2026-11-24 14:08:08,222 - paramiko.transport - DEBUG - [chan 49] EOF sent (49)
+2026-11-24 14:08:08,328 - paramiko.transport - DEBUG - [chan 49] EOF received (49)
+2026-11-24 14:08:08,328 - paramiko.transport - DEBUG - [chan 50] Max packet in: 32768 bytes
+2026-11-24 14:08:08,335 - paramiko.transport - DEBUG - [chan 50] Max packet out: 32768 bytes
+2026-11-24 14:08:08,336 - paramiko.transport - DEBUG - Secsh channel 50 opened.
+2026-11-24 14:08:08,399 - paramiko.transport - DEBUG - [chan 50] Sesch channel 50 request ok
+2026-11-24 14:08:08,400 - paramiko.transport - DEBUG - [chan 50] EOF sent (50)
+2026-11-24 14:08:08,497 - paramiko.transport - DEBUG - [chan 50] EOF received (50)
+2026-11-24 14:08:08,497 - paramiko.transport - DEBUG - [chan 51] Max packet in: 32768 bytes
+2026-11-24 14:08:08,505 - paramiko.transport - DEBUG - [chan 51] Max packet out: 32768 bytes
+2026-11-24 14:08:08,505 - paramiko.transport - DEBUG - Secsh channel 51 opened.
+2026-11-24 14:08:08,521 - paramiko.transport - DEBUG - [chan 51] Sesch channel 51 request ok
+2026-11-24 14:08:08,522 - paramiko.transport - DEBUG - [chan 51] EOF sent (51)
+2026-11-24 14:08:08,571 - paramiko.transport - DEBUG - [chan 51] EOF received (51)
+2026-11-24 14:08:08,572 - paramiko.transport - DEBUG - [chan 52] Max packet in: 32768 bytes
+2026-11-24 14:08:08,578 - paramiko.transport - DEBUG - [chan 52] Max packet out: 32768 bytes
+2026-11-24 14:08:08,581 - paramiko.transport - DEBUG - Secsh channel 52 opened.
+2026-11-24 14:08:08,592 - paramiko.transport - DEBUG - [chan 52] Sesch channel 52 request ok
+2026-11-24 14:08:08,592 - paramiko.transport - DEBUG - [chan 52] EOF sent (52)
+2026-11-24 14:08:08,650 - paramiko.transport - DEBUG - [chan 52] EOF received (52)
+2026-11-24 14:08:08,651 - paramiko.transport - DEBUG - [chan 53] Max packet in: 32768 bytes
+2026-11-24 14:08:08,657 - paramiko.transport - DEBUG - [chan 53] Max packet out: 32768 bytes
+2026-11-24 14:08:08,657 - paramiko.transport - DEBUG - Secsh channel 53 opened.
+2026-11-24 14:08:08,720 - paramiko.transport - DEBUG - [chan 53] Sesch channel 53 request ok
+2026-11-24 14:08:08,721 - paramiko.transport - DEBUG - [chan 53] EOF sent (53)
+2026-11-24 14:08:08,798 - paramiko.transport - DEBUG - [chan 53] EOF received (53)
+2026-11-24 14:08:08,798 - paramiko.transport - DEBUG - [chan 54] Max packet in: 32768 bytes
+2026-11-24 14:08:08,804 - paramiko.transport - DEBUG - [chan 54] Max packet out: 32768 bytes
+2026-11-24 14:08:08,804 - paramiko.transport - DEBUG - Secsh channel 54 opened.
+2026-11-24 14:08:08,818 - paramiko.transport - DEBUG - [chan 54] Sesch channel 54 request ok
+2026-11-24 14:08:08,818 - paramiko.transport - DEBUG - [chan 54] EOF sent (54)
+2026-11-24 14:08:08,891 - paramiko.transport - DEBUG - [chan 54] EOF received (54)
+2026-11-24 14:08:08,892 - paramiko.transport - DEBUG - [chan 55] Max packet in: 32768 bytes
+2026-11-24 14:08:08,902 - paramiko.transport - DEBUG - [chan 55] Max packet out: 32768 bytes
+2026-11-24 14:08:08,903 - paramiko.transport - DEBUG - Secsh channel 55 opened.
+2026-11-24 14:08:08,916 - paramiko.transport - DEBUG - [chan 55] Sesch channel 55 request ok
+2026-11-24 14:08:08,917 - paramiko.transport - DEBUG - [chan 55] EOF sent (55)
+2026-11-24 14:08:09,037 - paramiko.transport - DEBUG - [chan 55] EOF received (55)
+2026-11-24 14:08:09,037 - paramiko.transport - DEBUG - [chan 56] Max packet in: 32768 bytes
+2026-11-24 14:08:09,044 - paramiko.transport - DEBUG - [chan 56] Max packet out: 32768 bytes
+2026-11-24 14:08:09,044 - paramiko.transport - DEBUG - Secsh channel 56 opened.
+2026-11-24 14:08:09,060 - paramiko.transport - DEBUG - [chan 56] Sesch channel 56 request ok
+2026-11-24 14:08:09,061 - paramiko.transport - DEBUG - [chan 56] EOF sent (56)
+2026-11-24 14:08:09,129 - paramiko.transport - DEBUG - [chan 56] EOF received (56)
+2026-11-24 14:08:09,130 - paramiko.transport - DEBUG - [chan 57] Max packet in: 32768 bytes
+2026-11-24 14:08:09,135 - paramiko.transport - DEBUG - [chan 57] Max packet out: 32768 bytes
+2026-11-24 14:08:09,136 - paramiko.transport - DEBUG - Secsh channel 57 opened.
+2026-11-24 14:08:09,147 - paramiko.transport - DEBUG - [chan 57] Sesch channel 57 request ok
+2026-11-24 14:08:09,148 - paramiko.transport - DEBUG - [chan 57] EOF sent (57)
+2026-11-24 14:08:09,210 - paramiko.transport - DEBUG - [chan 57] EOF received (57)
+2026-11-24 14:08:09,212 - paramiko.transport - DEBUG - [chan 58] Max packet in: 32768 bytes
+2026-11-24 14:08:09,221 - paramiko.transport - DEBUG - [chan 58] Max packet out: 32768 bytes
+2026-11-24 14:08:09,221 - paramiko.transport - DEBUG - Secsh channel 58 opened.
+2026-11-24 14:08:09,231 - paramiko.transport - DEBUG - [chan 58] Sesch channel 58 request ok
+2026-11-24 14:08:09,232 - paramiko.transport - DEBUG - [chan 58] EOF sent (58)
+2026-11-24 14:08:09,289 - paramiko.transport - DEBUG - [chan 58] EOF received (58)
+2026-11-24 14:08:09,290 - paramiko.transport - DEBUG - [chan 59] Max packet in: 32768 bytes
+2026-11-24 14:08:09,354 - paramiko.transport - DEBUG - [chan 59] Max packet out: 32768 bytes
+2026-11-24 14:08:09,354 - paramiko.transport - DEBUG - Secsh channel 59 opened.
+2026-11-24 14:08:09,366 - paramiko.transport - DEBUG - [chan 59] Sesch channel 59 request ok
+2026-11-24 14:08:09,367 - paramiko.transport - DEBUG - [chan 59] EOF sent (59)
+2026-11-24 14:08:09,415 - paramiko.transport - DEBUG - [chan 59] EOF received (59)
+2026-11-24 14:08:09,416 - paramiko.transport - DEBUG - [chan 60] Max packet in: 32768 bytes
+2026-11-24 14:08:09,427 - paramiko.transport - DEBUG - [chan 60] Max packet out: 32768 bytes
+2026-11-24 14:08:09,427 - paramiko.transport - DEBUG - Secsh channel 60 opened.
+2026-11-24 14:08:09,441 - paramiko.transport - DEBUG - [chan 60] Sesch channel 60 request ok
+2026-11-24 14:08:09,442 - paramiko.transport - DEBUG - [chan 60] EOF sent (60)
+2026-11-24 14:08:09,488 - paramiko.transport - DEBUG - [chan 60] EOF received (60)
+2026-11-24 14:08:09,488 - paramiko.transport - DEBUG - [chan 61] Max packet in: 32768 bytes
+2026-11-24 14:08:09,499 - paramiko.transport - DEBUG - [chan 61] Max packet out: 32768 bytes
+2026-11-24 14:08:09,499 - paramiko.transport - DEBUG - Secsh channel 61 opened.
+2026-11-24 14:08:09,511 - paramiko.transport - DEBUG - [chan 61] Sesch channel 61 request ok
+2026-11-24 14:08:09,511 - paramiko.transport - DEBUG - [chan 61] EOF sent (61)
+2026-11-24 14:08:09,572 - paramiko.transport - DEBUG - [chan 61] EOF received (61)
+2026-11-24 14:08:09,573 - paramiko.transport - DEBUG - [chan 62] Max packet in: 32768 bytes
+2026-11-24 14:08:09,635 - paramiko.transport - DEBUG - [chan 62] Max packet out: 32768 bytes
+2026-11-24 14:08:09,635 - paramiko.transport - DEBUG - Secsh channel 62 opened.
+2026-11-24 14:08:09,649 - paramiko.transport - DEBUG - [chan 62] Sesch channel 62 request ok
+2026-11-24 14:08:09,649 - paramiko.transport - DEBUG - [chan 62] EOF sent (62)
+2026-11-24 14:08:09,742 - paramiko.transport - DEBUG - [chan 62] EOF received (62)
+2026-11-24 14:08:09,742 - paramiko.transport - DEBUG - [chan 63] Max packet in: 32768 bytes
+2026-11-24 14:08:09,747 - paramiko.transport - DEBUG - [chan 63] Max packet out: 32768 bytes
+2026-11-24 14:08:09,748 - paramiko.transport - DEBUG - Secsh channel 63 opened.
+2026-11-24 14:08:09,770 - paramiko.transport - DEBUG - [chan 63] Sesch channel 63 request ok
+2026-11-24 14:08:09,771 - paramiko.transport - DEBUG - Ignoring message for dead channel 62
+2026-11-24 14:08:09,771 - paramiko.transport - DEBUG - Ignoring message for dead channel 62
+2026-11-24 14:08:09,771 - paramiko.transport - DEBUG - [chan 63] EOF sent (63)
+2026-11-24 14:08:09,887 - paramiko.transport - DEBUG - [chan 63] EOF received (63)
+2026-11-24 14:08:09,888 - paramiko.transport - DEBUG - [chan 64] Max packet in: 32768 bytes
+2026-11-24 14:08:09,900 - paramiko.transport - DEBUG - [chan 64] Max packet out: 32768 bytes
+2026-11-24 14:08:09,901 - paramiko.transport - DEBUG - Secsh channel 64 opened.
+2026-11-24 14:08:09,922 - paramiko.transport - DEBUG - [chan 64] Sesch channel 64 request ok
+2026-11-24 14:08:09,923 - paramiko.transport - DEBUG - [chan 64] EOF sent (64)
+2026-11-24 14:08:10,064 - paramiko.transport - DEBUG - [chan 64] EOF received (64)
+2026-11-24 14:08:10,064 - paramiko.transport - DEBUG - [chan 65] Max packet in: 32768 bytes
+2026-11-24 14:08:10,074 - paramiko.transport - DEBUG - [chan 65] Max packet out: 32768 bytes
+2026-11-24 14:08:10,074 - paramiko.transport - DEBUG - Secsh channel 65 opened.
+2026-11-24 14:08:10,083 - paramiko.transport - DEBUG - [chan 65] Sesch channel 65 request ok
+2026-11-24 14:08:10,083 - paramiko.transport - DEBUG - [chan 65] EOF sent (65)
+2026-11-24 14:08:10,162 - paramiko.transport - DEBUG - [chan 65] EOF received (65)
+2026-11-24 14:08:10,163 - paramiko.transport - DEBUG - [chan 66] Max packet in: 32768 bytes
+2026-11-24 14:08:10,170 - paramiko.transport - DEBUG - [chan 66] Max packet out: 32768 bytes
+2026-11-24 14:08:10,170 - paramiko.transport - DEBUG - Secsh channel 66 opened.
+2026-11-24 14:08:10,191 - paramiko.transport - DEBUG - [chan 66] Sesch channel 66 request ok
+2026-11-24 14:08:10,191 - paramiko.transport - DEBUG - [chan 66] EOF sent (66)
+2026-11-24 14:08:10,265 - paramiko.transport - DEBUG - [chan 66] EOF received (66)
+2026-11-24 14:08:10,265 - paramiko.transport - DEBUG - [chan 67] Max packet in: 32768 bytes
+2026-11-24 14:08:10,276 - paramiko.transport - DEBUG - [chan 67] Max packet out: 32768 bytes
+2026-11-24 14:08:10,277 - paramiko.transport - DEBUG - Secsh channel 67 opened.
+2026-11-24 14:08:10,289 - paramiko.transport - DEBUG - [chan 67] Sesch channel 67 request ok
+2026-11-24 14:08:10,290 - paramiko.transport - DEBUG - [chan 67] EOF sent (67)
+2026-11-24 14:08:10,360 - paramiko.transport - DEBUG - [chan 67] EOF received (67)
+2026-11-24 14:08:10,362 - paramiko.transport - DEBUG - [chan 68] Max packet in: 32768 bytes
+2026-11-24 14:08:10,371 - paramiko.transport - DEBUG - [chan 68] Max packet out: 32768 bytes
+2026-11-24 14:08:10,371 - paramiko.transport - DEBUG - Secsh channel 68 opened.
+2026-11-24 14:08:10,384 - paramiko.transport - DEBUG - [chan 68] Sesch channel 68 request ok
+2026-11-24 14:08:10,385 - paramiko.transport - DEBUG - [chan 68] EOF sent (68)
+2026-11-24 14:08:10,475 - paramiko.transport - DEBUG - [chan 68] EOF received (68)
+2026-11-24 14:08:10,476 - paramiko.transport - DEBUG - [chan 69] Max packet in: 32768 bytes
+2026-11-24 14:08:10,483 - paramiko.transport - DEBUG - [chan 69] Max packet out: 32768 bytes
+2026-11-24 14:08:10,483 - paramiko.transport - DEBUG - Secsh channel 69 opened.
+2026-11-24 14:08:10,505 - paramiko.transport - DEBUG - [chan 69] Sesch channel 69 request ok
+2026-11-24 14:08:10,506 - paramiko.transport - DEBUG - [chan 69] EOF sent (69)
+2026-11-24 14:08:10,612 - paramiko.transport - DEBUG - [chan 69] EOF received (69)
+2026-11-24 14:08:10,613 - paramiko.transport - DEBUG - [chan 70] Max packet in: 32768 bytes
+2026-11-24 14:08:10,626 - paramiko.transport - DEBUG - [chan 70] Max packet out: 32768 bytes
+2026-11-24 14:08:10,626 - paramiko.transport - DEBUG - Secsh channel 70 opened.
+2026-11-24 14:08:10,640 - paramiko.transport - DEBUG - [chan 70] Sesch channel 70 request ok
+2026-11-24 14:08:10,641 - paramiko.transport - DEBUG - [chan 70] EOF sent (70)
+2026-11-24 14:08:10,752 - paramiko.transport - DEBUG - [chan 70] EOF received (70)
+2026-11-24 14:08:10,754 - paramiko.transport - DEBUG - [chan 71] Max packet in: 32768 bytes
+2026-11-24 14:08:10,766 - paramiko.transport - DEBUG - [chan 71] Max packet out: 32768 bytes
+2026-11-24 14:08:10,767 - paramiko.transport - DEBUG - Secsh channel 71 opened.
+2026-11-24 14:08:10,777 - paramiko.transport - DEBUG - [chan 71] Sesch channel 71 request ok
+2026-11-24 14:08:10,777 - paramiko.transport - DEBUG - [chan 71] EOF sent (71)
+2026-11-24 14:08:10,876 - paramiko.transport - DEBUG - [chan 71] EOF received (71)
+2026-11-24 14:08:10,877 - paramiko.transport - DEBUG - [chan 72] Max packet in: 32768 bytes
+2026-11-24 14:08:10,884 - paramiko.transport - DEBUG - [chan 72] Max packet out: 32768 bytes
+2026-11-24 14:08:10,885 - paramiko.transport - DEBUG - Secsh channel 72 opened.
+2026-11-24 14:08:10,898 - paramiko.transport - DEBUG - [chan 72] Sesch channel 72 request ok
+2026-11-24 14:08:10,899 - paramiko.transport - DEBUG - [chan 72] EOF sent (72)
+2026-11-24 14:08:10,951 - paramiko.transport - DEBUG - [chan 72] EOF received (72)
+2026-11-24 14:08:10,952 - paramiko.transport - DEBUG - [chan 73] Max packet in: 32768 bytes
+2026-11-24 14:08:10,963 - paramiko.transport - DEBUG - [chan 73] Max packet out: 32768 bytes
+2026-11-24 14:08:10,963 - paramiko.transport - DEBUG - Secsh channel 73 opened.
+2026-11-24 14:08:10,974 - paramiko.transport - DEBUG - [chan 73] Sesch channel 73 request ok
+2026-11-24 14:08:10,974 - paramiko.transport - DEBUG - [chan 73] EOF sent (73)
+2026-11-24 14:08:11,027 - paramiko.transport - DEBUG - [chan 73] EOF received (73)
+2026-11-24 14:08:11,028 - paramiko.transport - DEBUG - [chan 74] Max packet in: 32768 bytes
+2026-11-24 14:08:11,033 - paramiko.transport - DEBUG - [chan 74] Max packet out: 32768 bytes
+2026-11-24 14:08:11,033 - paramiko.transport - DEBUG - Secsh channel 74 opened.
+2026-11-24 14:08:11,071 - paramiko.transport - DEBUG - [chan 74] Sesch channel 74 request ok
+2026-11-24 14:08:11,072 - paramiko.transport - DEBUG - [chan 74] EOF sent (74)
+2026-11-24 14:08:11,092 - paramiko.transport - DEBUG - [chan 74] EOF received (74)
+2026-11-24 14:08:11,093 - paramiko.transport - DEBUG - [chan 75] Max packet in: 32768 bytes
+2026-11-24 14:08:11,102 - paramiko.transport - DEBUG - [chan 75] Max packet out: 32768 bytes
+2026-11-24 14:08:11,102 - paramiko.transport - DEBUG - Secsh channel 75 opened.
+2026-11-24 14:08:11,166 - paramiko.transport - DEBUG - [chan 75] Sesch channel 75 request ok
+2026-11-24 14:08:11,166 - paramiko.transport - DEBUG - [chan 75] EOF sent (75)
+2026-11-24 14:08:11,217 - paramiko.transport - DEBUG - [chan 75] EOF received (75)
+2026-11-24 14:08:11,217 - paramiko.transport - DEBUG - [chan 76] Max packet in: 32768 bytes
+2026-11-24 14:08:11,226 - paramiko.transport - DEBUG - [chan 76] Max packet out: 32768 bytes
+2026-11-24 14:08:11,226 - paramiko.transport - DEBUG - Secsh channel 76 opened.
+2026-11-24 14:08:11,238 - paramiko.transport - DEBUG - [chan 76] Sesch channel 76 request ok
+2026-11-24 14:08:11,239 - paramiko.transport - DEBUG - [chan 76] EOF sent (76)
+2026-11-24 14:08:11,311 - paramiko.transport - DEBUG - [chan 76] EOF received (76)
+2026-11-24 14:08:11,312 - paramiko.transport - DEBUG - [chan 77] Max packet in: 32768 bytes
+2026-11-24 14:08:11,321 - paramiko.transport - DEBUG - [chan 77] Max packet out: 32768 bytes
+2026-11-24 14:08:11,321 - paramiko.transport - DEBUG - Secsh channel 77 opened.
+2026-11-24 14:08:11,329 - paramiko.transport - DEBUG - [chan 77] Sesch channel 77 request ok
+2026-11-24 14:08:11,329 - paramiko.transport - DEBUG - [chan 77] EOF sent (77)
+2026-11-24 14:08:11,377 - paramiko.transport - DEBUG - [chan 77] EOF received (77)
+2026-11-24 14:08:11,378 - paramiko.transport - DEBUG - [chan 78] Max packet in: 32768 bytes
+2026-11-24 14:08:11,383 - paramiko.transport - DEBUG - [chan 78] Max packet out: 32768 bytes
+2026-11-24 14:08:11,383 - paramiko.transport - DEBUG - Secsh channel 78 opened.
+2026-11-24 14:08:11,396 - paramiko.transport - DEBUG - [chan 78] Sesch channel 78 request ok
+2026-11-24 14:08:11,396 - paramiko.transport - DEBUG - [chan 78] EOF sent (78)
+2026-11-24 14:08:11,449 - paramiko.transport - DEBUG - [chan 78] EOF received (78)
+2026-11-24 14:08:11,451 - paramiko.transport - DEBUG - [chan 79] Max packet in: 32768 bytes
+2026-11-24 14:08:11,459 - paramiko.transport - DEBUG - [chan 79] Max packet out: 32768 bytes
+2026-11-24 14:08:11,460 - paramiko.transport - DEBUG - Secsh channel 79 opened.
+2026-11-24 14:08:11,468 - paramiko.transport - DEBUG - [chan 79] Sesch channel 79 request ok
+2026-11-24 14:08:11,469 - paramiko.transport - DEBUG - [chan 79] EOF sent (79)
+2026-11-24 14:08:11,520 - paramiko.transport - DEBUG - [chan 79] EOF received (79)
+2026-11-24 14:08:11,520 - paramiko.transport - DEBUG - [chan 80] Max packet in: 32768 bytes
+2026-11-24 14:08:11,526 - paramiko.transport - DEBUG - [chan 80] Max packet out: 32768 bytes
+2026-11-24 14:08:11,526 - paramiko.transport - DEBUG - Secsh channel 80 opened.
+2026-11-24 14:08:11,592 - paramiko.transport - DEBUG - [chan 80] Sesch channel 80 request ok
+2026-11-24 14:08:11,592 - paramiko.transport - DEBUG - [chan 80] EOF sent (80)
+2026-11-24 14:08:11,659 - paramiko.transport - DEBUG - [chan 80] EOF received (80)
+2026-11-24 14:08:11,662 - paramiko.transport - DEBUG - [chan 81] Max packet in: 32768 bytes
+2026-11-24 14:08:11,672 - paramiko.transport - DEBUG - [chan 81] Max packet out: 32768 bytes
+2026-11-24 14:08:11,672 - paramiko.transport - DEBUG - Secsh channel 81 opened.
+2026-11-24 14:08:11,682 - paramiko.transport - DEBUG - [chan 81] Sesch channel 81 request ok
+2026-11-24 14:08:11,682 - paramiko.transport - DEBUG - [chan 81] EOF sent (81)
+2026-11-24 14:08:11,755 - paramiko.transport - DEBUG - [chan 81] EOF received (81)
+2026-11-24 14:08:11,756 - paramiko.transport - DEBUG - [chan 82] Max packet in: 32768 bytes
+2026-11-24 14:08:11,762 - paramiko.transport - DEBUG - [chan 82] Max packet out: 32768 bytes
+2026-11-24 14:08:11,763 - paramiko.transport - DEBUG - Secsh channel 82 opened.
+2026-11-24 14:08:11,776 - paramiko.transport - DEBUG - [chan 82] Sesch channel 82 request ok
+2026-11-24 14:08:11,777 - paramiko.transport - DEBUG - [chan 82] EOF sent (82)
+2026-11-24 14:08:11,876 - paramiko.transport - DEBUG - [chan 82] EOF received (82)
+2026-11-24 14:08:11,877 - paramiko.transport - DEBUG - [chan 83] Max packet in: 32768 bytes
+2026-11-24 14:08:11,890 - paramiko.transport - DEBUG - [chan 83] Max packet out: 32768 bytes
+2026-11-24 14:08:11,890 - paramiko.transport - DEBUG - Secsh channel 83 opened.
+2026-11-24 14:08:11,914 - paramiko.transport - DEBUG - [chan 83] Sesch channel 83 request ok
+2026-11-24 14:08:11,914 - paramiko.transport - DEBUG - [chan 83] EOF sent (83)
+2026-11-24 14:08:11,964 - paramiko.transport - DEBUG - [chan 83] EOF received (83)
+2026-11-24 14:08:11,965 - paramiko.transport - DEBUG - [chan 84] Max packet in: 32768 bytes
+2026-11-24 14:08:11,971 - paramiko.transport - DEBUG - [chan 84] Max packet out: 32768 bytes
+2026-11-24 14:08:11,971 - paramiko.transport - DEBUG - Secsh channel 84 opened.
+2026-11-24 14:08:11,983 - paramiko.transport - DEBUG - [chan 84] Sesch channel 84 request ok
+2026-11-24 14:08:11,983 - paramiko.transport - DEBUG - [chan 84] EOF sent (84)
+2026-11-24 14:08:12,036 - paramiko.transport - DEBUG - [chan 84] EOF received (84)
+2026-11-24 14:08:12,036 - paramiko.transport - DEBUG - [chan 85] Max packet in: 32768 bytes
+2026-11-24 14:08:12,046 - paramiko.transport - DEBUG - [chan 85] Max packet out: 32768 bytes
+2026-11-24 14:08:12,047 - paramiko.transport - DEBUG - Secsh channel 85 opened.
+2026-11-24 14:08:12,112 - paramiko.transport - DEBUG - [chan 85] Sesch channel 85 request ok
+2026-11-24 14:08:12,112 - paramiko.transport - DEBUG - [chan 85] EOF sent (85)
+2026-11-24 14:08:12,164 - paramiko.transport - DEBUG - [chan 85] EOF received (85)
+2026-11-24 14:08:12,164 - paramiko.transport - DEBUG - [chan 86] Max packet in: 32768 bytes
+2026-11-24 14:08:12,171 - paramiko.transport - DEBUG - [chan 86] Max packet out: 32768 bytes
+2026-11-24 14:08:12,171 - paramiko.transport - DEBUG - Secsh channel 86 opened.
+2026-11-24 14:08:12,183 - paramiko.transport - DEBUG - [chan 86] Sesch channel 86 request ok
+2026-11-24 14:08:12,183 - paramiko.transport - DEBUG - [chan 86] EOF sent (86)
+2026-11-24 14:08:12,237 - paramiko.transport - DEBUG - [chan 86] EOF received (86)
+2026-11-24 14:08:12,238 - paramiko.transport - DEBUG - [chan 87] Max packet in: 32768 bytes
+2026-11-24 14:08:12,295 - paramiko.transport - DEBUG - [chan 87] Max packet out: 32768 bytes
+2026-11-24 14:08:12,296 - paramiko.transport - DEBUG - Secsh channel 87 opened.
+2026-11-24 14:08:12,306 - paramiko.transport - DEBUG - [chan 87] Sesch channel 87 request ok
+2026-11-24 14:08:12,306 - paramiko.transport - DEBUG - [chan 87] EOF sent (87)
+2026-11-24 14:08:12,356 - paramiko.transport - DEBUG - [chan 87] EOF received (87)
+2026-11-24 14:08:12,357 - paramiko.transport - DEBUG - [chan 88] Max packet in: 32768 bytes
+2026-11-24 14:08:12,367 - paramiko.transport - DEBUG - [chan 88] Max packet out: 32768 bytes
+2026-11-24 14:08:12,367 - paramiko.transport - DEBUG - Secsh channel 88 opened.
+2026-11-24 14:08:12,377 - paramiko.transport - DEBUG - [chan 88] Sesch channel 88 request ok
+2026-11-24 14:08:12,377 - paramiko.transport - DEBUG - [chan 88] EOF sent (88)
+2026-11-24 14:08:12,458 - paramiko.transport - DEBUG - [chan 88] EOF received (88)
+2026-11-24 14:08:12,459 - paramiko.transport - DEBUG - [chan 89] Max packet in: 32768 bytes
+2026-11-24 14:08:12,468 - paramiko.transport - DEBUG - [chan 89] Max packet out: 32768 bytes
+2026-11-24 14:08:12,468 - paramiko.transport - DEBUG - Secsh channel 89 opened.
+2026-11-24 14:08:12,582 - paramiko.transport - DEBUG - [chan 89] Sesch channel 89 request ok
+2026-11-24 14:08:12,582 - paramiko.transport - DEBUG - [chan 89] EOF sent (89)
+2026-11-24 14:08:12,683 - paramiko.transport - DEBUG - [chan 89] EOF received (89)
+2026-11-24 14:08:12,684 - paramiko.transport - DEBUG - [chan 90] Max packet in: 32768 bytes
+2026-11-24 14:08:12,691 - paramiko.transport - DEBUG - [chan 90] Max packet out: 32768 bytes
+2026-11-24 14:08:12,691 - paramiko.transport - DEBUG - Secsh channel 90 opened.
+2026-11-24 14:08:12,714 - paramiko.transport - DEBUG - [chan 90] Sesch channel 90 request ok
+2026-11-24 14:08:12,715 - paramiko.transport - DEBUG - [chan 90] EOF sent (90)
+2026-11-24 14:08:12,809 - paramiko.transport - DEBUG - [chan 90] EOF received (90)
+2026-11-24 14:08:12,810 - paramiko.transport - DEBUG - [chan 91] Max packet in: 32768 bytes
+2026-11-24 14:08:12,830 - paramiko.transport - DEBUG - [chan 91] Max packet out: 32768 bytes
+2026-11-24 14:08:12,830 - paramiko.transport - DEBUG - Secsh channel 91 opened.
+2026-11-24 14:08:12,840 - paramiko.transport - DEBUG - [chan 91] Sesch channel 91 request ok
+2026-11-24 14:08:12,840 - paramiko.transport - DEBUG - [chan 91] EOF sent (91)
+2026-11-24 14:08:12,935 - paramiko.transport - DEBUG - [chan 91] EOF received (91)
+2026-11-24 14:08:12,936 - paramiko.transport - DEBUG - [chan 92] Max packet in: 32768 bytes
+2026-11-24 14:08:12,943 - paramiko.transport - DEBUG - [chan 92] Max packet out: 32768 bytes
+2026-11-24 14:08:12,943 - paramiko.transport - DEBUG - Secsh channel 92 opened.
+2026-11-24 14:08:12,958 - paramiko.transport - DEBUG - [chan 92] Sesch channel 92 request ok
+2026-11-24 14:08:12,959 - paramiko.transport - DEBUG - [chan 92] EOF sent (92)
+2026-11-24 14:08:13,052 - paramiko.transport - DEBUG - [chan 92] EOF received (92)
+2026-11-24 14:08:13,053 - paramiko.transport - DEBUG - [chan 93] Max packet in: 32768 bytes
+2026-11-24 14:08:13,064 - paramiko.transport - DEBUG - [chan 93] Max packet out: 32768 bytes
+2026-11-24 14:08:13,064 - paramiko.transport - DEBUG - Secsh channel 93 opened.
+2026-11-24 14:08:13,078 - paramiko.transport - DEBUG - [chan 93] Sesch channel 93 request ok
+2026-11-24 14:08:13,079 - paramiko.transport - DEBUG - [chan 93] EOF sent (93)
+2026-11-24 14:08:13,184 - paramiko.transport - DEBUG - [chan 93] EOF received (93)
+2026-11-24 14:08:13,185 - paramiko.transport - DEBUG - [chan 94] Max packet in: 32768 bytes
+2026-11-24 14:08:13,194 - paramiko.transport - DEBUG - [chan 94] Max packet out: 32768 bytes
+2026-11-24 14:08:13,194 - paramiko.transport - DEBUG - Secsh channel 94 opened.
+2026-11-24 14:08:13,208 - paramiko.transport - DEBUG - [chan 94] Sesch channel 94 request ok
+2026-11-24 14:08:13,209 - paramiko.transport - DEBUG - [chan 94] EOF sent (94)
+2026-11-24 14:08:13,263 - paramiko.transport - DEBUG - [chan 94] EOF received (94)
+2026-11-24 14:08:13,264 - paramiko.transport - DEBUG - [chan 95] Max packet in: 32768 bytes
+2026-11-24 14:08:13,326 - paramiko.transport - DEBUG - [chan 95] Max packet out: 32768 bytes
+2026-11-24 14:08:13,326 - paramiko.transport - DEBUG - Secsh channel 95 opened.
+2026-11-24 14:08:13,336 - paramiko.transport - DEBUG - [chan 95] Sesch channel 95 request ok
+2026-11-24 14:08:13,337 - paramiko.transport - DEBUG - [chan 95] EOF sent (95)
+2026-11-24 14:08:13,389 - paramiko.transport - DEBUG - [chan 95] EOF received (95)
+2026-11-24 14:08:13,390 - paramiko.transport - DEBUG - [chan 96] Max packet in: 32768 bytes
+2026-11-24 14:08:13,397 - paramiko.transport - DEBUG - [chan 96] Max packet out: 32768 bytes
+2026-11-24 14:08:13,398 - paramiko.transport - DEBUG - Secsh channel 96 opened.
+2026-11-24 14:08:13,411 - paramiko.transport - DEBUG - [chan 96] Sesch channel 96 request ok
+2026-11-24 14:08:13,412 - paramiko.transport - DEBUG - [chan 96] EOF sent (96)
+2026-11-24 14:08:13,463 - paramiko.transport - DEBUG - [chan 96] EOF received (96)
+2026-11-24 14:08:13,463 - paramiko.transport - DEBUG - [chan 97] Max packet in: 32768 bytes
+2026-11-24 14:08:13,481 - paramiko.transport - DEBUG - [chan 97] Max packet out: 32768 bytes
+2026-11-24 14:08:13,482 - paramiko.transport - DEBUG - Secsh channel 97 opened.
+2026-11-24 14:08:13,548 - paramiko.transport - DEBUG - [chan 97] Sesch channel 97 request ok
+2026-11-24 14:08:13,549 - paramiko.transport - DEBUG - [chan 97] EOF sent (97)
+2026-11-24 14:08:13,606 - paramiko.transport - DEBUG - [chan 97] EOF received (97)
+2026-11-24 14:08:13,608 - paramiko.transport - DEBUG - [chan 98] Max packet in: 32768 bytes
+2026-11-24 14:08:13,616 - paramiko.transport - DEBUG - [chan 98] Max packet out: 32768 bytes
+2026-11-24 14:08:13,616 - paramiko.transport - DEBUG - Secsh channel 98 opened.
+2026-11-24 14:08:13,626 - paramiko.transport - DEBUG - [chan 98] Sesch channel 98 request ok
+2026-11-24 14:08:13,627 - paramiko.transport - DEBUG - [chan 98] EOF sent (98)
+2026-11-24 14:08:13,685 - paramiko.transport - DEBUG - [chan 98] EOF received (98)
+2026-11-24 14:08:13,685 - paramiko.transport - DEBUG - [chan 99] Max packet in: 32768 bytes
+2026-11-24 14:08:13,691 - paramiko.transport - DEBUG - [chan 99] Max packet out: 32768 bytes
+2026-11-24 14:08:13,691 - paramiko.transport - DEBUG - Secsh channel 99 opened.
+2026-11-24 14:08:13,708 - paramiko.transport - DEBUG - [chan 99] Sesch channel 99 request ok
+2026-11-24 14:08:13,708 - paramiko.transport - DEBUG - [chan 99] EOF sent (99)
+2026-11-24 14:08:13,764 - paramiko.transport - DEBUG - [chan 99] EOF received (99)
+2026-11-24 14:08:13,765 - root - INFO - AMSAT time:    2026-11-24T14:08:11.213
+2026-11-24 14:08:13,768 - root - INFO - Computer time: 2026-11-24T14:08:11.060
+2026-11-24 14:08:13,769 - root - INFO - Clock offset (AMSAT - computer): +0.153 s +/- 0.032 s (best of 100 samples)
+2026-11-24 14:08:13,771 - paramiko.transport - DEBUG - [chan 100] Max packet in: 32768 bytes
+2026-11-24 14:08:13,789 - paramiko.transport - DEBUG - [chan 100] Max packet out: 32768 bytes
+2026-11-24 14:08:13,789 - paramiko.transport - DEBUG - Secsh channel 100 opened.
+2026-11-24 14:08:13,800 - paramiko.transport - DEBUG - [chan 100] Sesch channel 100 request ok
+2026-11-24 14:08:16,631 - paramiko.transport - DEBUG - [chan 100] EOF received (100)
+2026-11-24 14:08:16,631 - root - INFO - /home/pi/CubeSatSim/telem: runs for 2.564 s on the AMSAT, 2.860 s round trip -> 0.296 s delay
+2026-11-24 14:08:16,633 - paramiko.transport - DEBUG - [chan 100] EOF sent (100)
+2026-11-24 14:08:16,634 - paramiko.transport - DEBUG - EOF in transport thread
